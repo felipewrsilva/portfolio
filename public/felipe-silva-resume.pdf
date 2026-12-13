@@ -15,7 +15,7 @@ endobj
 << /Title (FELIPE SILVA - Senior Software Engineer \(.NET / Full-Stack\)) /Author (FELIPE SILVA) /Subject (C# | .NET | ASP.NET Core | REST APIs | SQL Server | EF Core | Azure | React | TypeScript | Docker | CI/CD) /Creator (data/cv.ts) /Producer (portfolio resume builder) >>
 endobj
 6 0 obj
-<< /Length 6872 >>
+<< /Length 6935 >>
 stream
 BT 0.040 0.070 0.130 rg 0.90 Tc
 /F2 20 Tf
@@ -97,17 +97,17 @@ ET
 BT 0.040 0.070 0.130 rg 0 Tc
 /F1 9.5 Tf
 1 0 0 1 58.00 591.80 Tm
-(code review, and mentoring on the team path. Full-stack when the product needs one owner: React, Next.js, and) Tj
+(code review, and mentoring on the team path. Full-stack when the product needs one owner: checkout, payments,) Tj
 ET
 BT 0.040 0.070 0.130 rg 0 Tc
 /F1 9.5 Tf
 1 0 0 1 58.00 577.20 Tm
-(TypeScript at Afya, plus Razor Pages operator UIs at IQVIA. Day-to-day delivery includes AI coding assistants) Tj
+(and Salesforce/RM integrations in React, Next.js, and TypeScript at Afya, plus Razor Pages operator UIs at IQVIA.) Tj
 ET
 BT 0.040 0.070 0.130 rg 0 Tc
 /F1 9.5 Tf
 1 0 0 1 58.00 562.60 Tm
-(\(Copilot and similar\) on .NET work.) Tj
+(Day-to-day delivery includes AI coding assistants \(Copilot and similar\) on .NET work.) Tj
 ET
 BT 0.170 0.290 0.210 rg 1.50 Tc
 /F2 8.4 Tf
@@ -138,7 +138,7 @@ ET
 BT 0.040 0.070 0.130 rg 0 Tc
 /F1 9.5 Tf
 1 0 0 1 132.59 479.80 Tm
-(Microservices, Docker) Tj
+(Microservices, Docker, Node.js) Tj
 ET
 BT 0.170 0.290 0.210 rg 0 Tc
 /F2 9.5 Tf
@@ -315,7 +315,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 6 0 R /Annots [<< /Type /Annot /Subtype /Link /Rect [122.85 678.00 190.04 689.00] /Border [0 0 0] /A << /S /URI /URI (tel:+34657990070) >> >> << /Type /Annot /Subtype /Link /Rect [201.84 678.00 301.37 689.00] /Border [0 0 0] /A << /S /URI /URI (mailto:contact@felipewrsilva.dev) >> >> << /Type /Annot /Subtype /Link /Rect [313.17 678.00 419.26 689.00] /Border [0 0 0] /A << /S /URI /URI (https://linkedin.com/in/felipewrsilva) >> >> << /Type /Annot /Subtype /Link /Rect [431.06 678.00 494.14 689.00] /Border [0 0 0] /A << /S /URI /URI (https://felipewrsilva.dev) >> >>] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> >>
 endobj
 8 0 obj
-<< /Length 3972 >>
+<< /Length 5166 >>
 stream
 BT 0.040 0.070 0.130 rg 0 Tc
 /F2 11 Tf
@@ -340,12 +340,12 @@ ET
 BT 0.040 0.070 0.130 rg 0 Tc
 /F1 9.5 Tf
 1 0 0 1 72.00 716.00 Tm
-(Built checkout and acquisition end to end in TypeScript, Next.js, React, Node.js, MongoDB, and AWS, including) Tj
+(Owned checkout and post-purchase revenue \(discounts, coupons, payment rules\) in TypeScript, Next.js, React,) Tj
 ET
 BT 0.040 0.070 0.130 rg 0 Tc
 /F1 9.5 Tf
 1 0 0 1 72.00 701.40 Tm
-(payments, contracts, and production support.) Tj
+(Node.js serverless, MongoDB, and AWS, including payments, contracts, and production support.) Tj
 ET
 BT 0.170 0.290 0.210 rg 0 Tc
 /F1 9.5 Tf
@@ -355,148 +355,193 @@ ET
 BT 0.040 0.070 0.130 rg 0 Tc
 /F1 9.5 Tf
 1 0 0 1 72.00 683.30 Tm
-(Raised conversions by 12% and checkout throughput by more than 80% after an AWS modernization and) Tj
+(Led unified and bundle commerce across checkout, Payment Layer, Salesforce, and TOTVS RM so mixed) Tj
 ET
 BT 0.040 0.070 0.130 rg 0 Tc
 /F1 9.5 Tf
 1 0 0 1 72.00 668.70 Tm
+(one-shot plus recurring orders kept consistent contract and installment payloads.) Tj
+ET
+BT 0.170 0.290 0.210 rg 0 Tc
+/F1 9.5 Tf
+1 0 0 1 59.00 650.60 Tm
+(-) Tj
+ET
+BT 0.040 0.070 0.130 rg 0 Tc
+/F1 9.5 Tf
+1 0 0 1 72.00 650.60 Tm
+(Operated ~200k+ monthly order and contract sync events to Salesforce and Payment Layer, plus ~60k-90k RM) Tj
+ET
+BT 0.040 0.070 0.130 rg 0 Tc
+/F1 9.5 Tf
+1 0 0 1 72.00 636.00 Tm
+(installment syncs, with lock-aware retry and requeue.) Tj
+ET
+BT 0.170 0.290 0.210 rg 0 Tc
+/F1 9.5 Tf
+1 0 0 1 59.00 617.90 Tm
+(-) Tj
+ET
+BT 0.040 0.070 0.130 rg 0 Tc
+/F1 9.5 Tf
+1 0 0 1 72.00 617.90 Tm
+(Cut Salesforce coupon sync DLQ peaks from ~15k messages to the low hundreds under burst traffic, and kept the) Tj
+ET
+BT 0.040 0.070 0.130 rg 0 Tc
+/F1 9.5 Tf
+1 0 0 1 72.00 603.30 Tm
+(recurring-payment SQS DLQ at zero backlog.) Tj
+ET
+BT 0.170 0.290 0.210 rg 0 Tc
+/F1 9.5 Tf
+1 0 0 1 59.00 585.20 Tm
+(-) Tj
+ET
+BT 0.040 0.070 0.130 rg 0 Tc
+/F1 9.5 Tf
+1 0 0 1 72.00 585.20 Tm
+(Raised conversions by 12% and checkout throughput by more than 80% after an AWS modernization and) Tj
+ET
+BT 0.040 0.070 0.130 rg 0 Tc
+/F1 9.5 Tf
+1 0 0 1 72.00 570.60 Tm
 (zero-downtime cutover.) Tj
 ET
 BT 0.040 0.070 0.130 rg 0 Tc
 /F2 11 Tf
-1 0 0 1 58.00 644.60 Tm
+1 0 0 1 58.00 546.50 Tm
 (Levilo) Tj
 ET
 BT 0.290 0.330 0.400 rg 0 Tc
 /F1 9 Tf
-1 0 0 1 446.95 644.60 Tm
+1 0 0 1 446.95 546.50 Tm
 (February 2016 - April 2017) Tj
 ET
 BT 0.170 0.290 0.210 rg 0 Tc
 /F1 9.2 Tf
-1 0 0 1 58.00 629.60 Tm
+1 0 0 1 58.00 531.50 Tm
 (Software Engineer  |  SaaS) Tj
 ET
 BT 0.170 0.290 0.210 rg 0 Tc
 /F1 9.5 Tf
-1 0 0 1 59.00 614.60 Tm
+1 0 0 1 59.00 516.50 Tm
 (-) Tj
 ET
 BT 0.040 0.070 0.130 rg 0 Tc
 /F1 9.5 Tf
-1 0 0 1 72.00 614.60 Tm
+1 0 0 1 72.00 516.50 Tm
 (Re-architected a desktop product as SaaS on ASP.NET Razor Pages, jQuery, and AdminLTE. Monthly churn fell) Tj
 ET
 BT 0.040 0.070 0.130 rg 0 Tc
 /F1 9.5 Tf
-1 0 0 1 72.00 600.00 Tm
+1 0 0 1 72.00 501.90 Tm
 (from 18% to 3%.) Tj
 ET
 BT 0.170 0.290 0.210 rg 0 Tc
 /F1 9.5 Tf
-1 0 0 1 59.00 581.90 Tm
+1 0 0 1 59.00 483.80 Tm
 (-) Tj
 ET
 BT 0.040 0.070 0.130 rg 0 Tc
 /F1 9.5 Tf
-1 0 0 1 72.00 581.90 Tm
+1 0 0 1 72.00 483.80 Tm
 (Operated cloud infrastructure for more than 5,000 active client operations during the cutover.) Tj
 ET
 BT 0.040 0.070 0.130 rg 0 Tc
 /F2 11 Tf
-1 0 0 1 58.00 557.80 Tm
+1 0 0 1 58.00 459.70 Tm
 (Senac) Tj
 ET
 BT 0.290 0.330 0.400 rg 0 Tc
 /F1 9 Tf
-1 0 0 1 436.94 557.80 Tm
+1 0 0 1 436.94 459.70 Tm
 (January 2015 - January 2016) Tj
 ET
 BT 0.170 0.290 0.210 rg 0 Tc
 /F1 9.2 Tf
-1 0 0 1 58.00 542.80 Tm
+1 0 0 1 58.00 444.70 Tm
 (Software Engineer  |  Education) Tj
 ET
 BT 0.170 0.290 0.210 rg 0 Tc
 /F1 9.5 Tf
-1 0 0 1 59.00 527.80 Tm
+1 0 0 1 59.00 429.70 Tm
 (-) Tj
 ET
 BT 0.040 0.070 0.130 rg 0 Tc
 /F1 9.5 Tf
-1 0 0 1 72.00 527.80 Tm
+1 0 0 1 72.00 429.70 Tm
 (Launched student payments with ASP.NET Core Identity and replaced manual invoice support with self-service.) Tj
 ET
 BT 0.170 0.290 0.210 rg 1.50 Tc
 /F2 8.4 Tf
-1 0 0 1 58.00 499.70 Tm
+1 0 0 1 58.00 401.60 Tm
 (EDUCATION) Tj
 ET
-0.780 0.800 0.830 rg 58 492.15 496 0.55 re f
+0.780 0.800 0.830 rg 58 394.05 496 0.55 re f
 BT 0.040 0.070 0.130 rg 0 Tc
 /F2 11 Tf
-1 0 0 1 58.00 476.70 Tm
+1 0 0 1 58.00 378.60 Tm
 (University of Sao Paulo \(USP\)) Tj
 ET
 BT 0.290 0.330 0.400 rg 0 Tc
 /F1 9 Tf
-1 0 0 1 427.44 476.70 Tm
+1 0 0 1 427.44 378.60 Tm
 (January 2019 - December 2022) Tj
 ET
 BT 0.170 0.290 0.210 rg 0 Tc
 /F1 9.2 Tf
-1 0 0 1 58.00 461.70 Tm
+1 0 0 1 58.00 363.60 Tm
 (Bachelor's degree in Information Systems) Tj
 ET
 BT 0.040 0.070 0.130 rg 0 Tc
 /F2 11 Tf
-1 0 0 1 58.00 440.70 Tm
+1 0 0 1 58.00 342.60 Tm
 (Sorocaba College of Engineering \(Facens\)) Tj
 ET
 BT 0.290 0.330 0.400 rg 0 Tc
 /F1 9 Tf
-1 0 0 1 427.44 440.70 Tm
+1 0 0 1 427.44 342.60 Tm
 (January 2014 - December 2018) Tj
 ET
 BT 0.170 0.290 0.210 rg 0 Tc
 /F1 9.2 Tf
-1 0 0 1 58.00 425.70 Tm
+1 0 0 1 58.00 327.60 Tm
 (Computer Engineering) Tj
 ET
 BT 0.170 0.290 0.210 rg 1.50 Tc
 /F2 8.4 Tf
-1 0 0 1 58.00 400.70 Tm
+1 0 0 1 58.00 302.60 Tm
 (LANGUAGES) Tj
 ET
-0.780 0.800 0.830 rg 58 393.15 496 0.55 re f
+0.780 0.800 0.830 rg 58 295.05 496 0.55 re f
 BT 0.170 0.290 0.210 rg 0 Tc
 /F2 9.5 Tf
-1 0 0 1 58.00 377.70 Tm
+1 0 0 1 58.00 279.60 Tm
 (English) Tj
 ET
 BT 0.040 0.070 0.130 rg 0 Tc
 /F1 9.5 Tf
-1 0 0 1 132.59 377.70 Tm
+1 0 0 1 132.59 279.60 Tm
 (Conversational) Tj
 ET
 BT 0.170 0.290 0.210 rg 0 Tc
 /F2 9.5 Tf
-1 0 0 1 58.00 359.10 Tm
+1 0 0 1 58.00 261.00 Tm
 (Portuguese) Tj
 ET
 BT 0.040 0.070 0.130 rg 0 Tc
 /F1 9.5 Tf
-1 0 0 1 132.59 359.10 Tm
+1 0 0 1 132.59 261.00 Tm
 (Native) Tj
 ET
 BT 0.170 0.290 0.210 rg 0 Tc
 /F2 9.5 Tf
-1 0 0 1 58.00 340.50 Tm
+1 0 0 1 58.00 242.40 Tm
 (Spanish) Tj
 ET
 BT 0.040 0.070 0.130 rg 0 Tc
 /F1 9.5 Tf
-1 0 0 1 132.59 340.50 Tm
+1 0 0 1 132.59 242.40 Tm
 (Conversational) Tj
 ET
 0.780 0.800 0.830 rg 58 40 496 0.5 re f
@@ -516,11 +561,11 @@ xref
 0000000232 00000 n 
 0000000334 00000 n 
 0000000625 00000 n 
-0000007549 00000 n 
-0000008249 00000 n 
-0000012273 00000 n 
+0000007612 00000 n 
+0000008312 00000 n 
+0000013530 00000 n 
 trailer
 << /Size 10 /Root 1 0 R /Info 5 0 R >>
 startxref
-12409
+13666
 %%EOF

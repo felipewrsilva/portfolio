@@ -5,7 +5,7 @@ export const profile = {
   resumeFocus:
     'C# | .NET | ASP.NET Core | REST APIs | SQL Server | EF Core | Azure | React | TypeScript | Docker | CI/CD',
   tagline:
-    'I build and operate .NET, REST API, and SQL\u00A0Server platforms that carry real production load. That includes Azure, CI/CD, EF Core, and ASP.NET Core operator UIs. At IQVIA the work is healthcare data under volume. Earlier roles covered React checkout, enterprise security APIs, and SaaS migrations.',
+    'I build and operate .NET, REST API, and SQL\u00A0Server platforms that carry real production load. That includes Azure, CI/CD, EF Core, and ASP.NET Core operator UIs. At IQVIA the work is healthcare data under volume. At Afya the work was edtech checkout and revenue integrations on Next.js and AWS.',
   company: 'IQVIA',
   location: 'Madrid, Spain',
   siteUrl: 'https://felipewrsilva.dev',
@@ -25,7 +25,7 @@ export const profile = {
 }
 
 export const summary = [
-  'Senior .NET engineer in Madrid with 10+ years in C#, ASP.NET Core, SQL Server, and REST APIs. I own production backends end to end: Azure, EF Core, Docker where the delivery path needs it, GitLab CI/CD and Azure DevOps, code review, and mentoring on the team path. Full-stack when the product needs one owner: React, Next.js, and TypeScript at Afya, plus Razor Pages operator UIs at IQVIA. Day-to-day delivery includes AI coding assistants (Copilot and similar) on .NET work.',
+  'Senior .NET engineer in Madrid with 10+ years in C#, ASP.NET Core, SQL Server, and REST APIs. I own production backends end to end: Azure, EF Core, Docker where the delivery path needs it, GitLab CI/CD and Azure DevOps, code review, and mentoring on the team path. Full-stack when the product needs one owner: checkout, payments, and Salesforce/RM integrations in React, Next.js, and TypeScript at Afya, plus Razor Pages operator UIs at IQVIA. Day-to-day delivery includes AI coding assistants (Copilot and similar) on .NET work.',
 ]
 
 export const resumeSkills = {
@@ -41,6 +41,7 @@ export const resumeSkills = {
     'Clean Architecture',
     'Microservices',
     'Docker',
+    'Node.js',
   ],
   Frontend: ['React', 'Next.js', 'TypeScript', 'Razor Pages', 'jQuery'],
   'Cloud & data': [
@@ -166,11 +167,14 @@ export const experience: ExperienceRole[] = [
     role: 'Senior Software Engineer',
     period: 'May 2017 - March 2018',
     industry: 'Healthcare education',
-    audience: 'Healthcare education checkout and acquisition',
+    audience: 'Healthcare education checkout, payments, and revenue integrations',
     overview:
-      'Full-stack engineer on checkout and customer acquisition. Stack: TypeScript, Next.js, React, Node.js, MongoDB, REST APIs, and AWS.',
+      'Full-stack engineer on checkout, payments, and revenue integrations. Stack: TypeScript, Next.js, React, Node.js, MongoDB, REST APIs, AWS Lambda, SQS, Salesforce, and TOTVS RM.',
     bullets: [
-      'Built checkout and acquisition end to end in TypeScript, Next.js, React, Node.js, MongoDB, and AWS, including payments, contracts, and production support.',
+      'Owned checkout and post-purchase revenue (discounts, coupons, payment rules) in TypeScript, Next.js, React, Node.js serverless, MongoDB, and AWS, including payments, contracts, and production support.',
+      'Led unified and bundle commerce across checkout, Payment Layer, Salesforce, and TOTVS RM so mixed one-shot plus recurring orders kept consistent contract and installment payloads.',
+      'Operated ~200k+ monthly order and contract sync events to Salesforce and Payment Layer, plus ~60k-90k RM installment syncs, with lock-aware retry and requeue.',
+      'Cut Salesforce coupon sync DLQ peaks from ~15k messages to the low hundreds under burst traffic, and kept the recurring-payment SQS DLQ at zero backlog.',
       'Raised conversions by 12% and checkout throughput by more than 80% after an AWS modernization and zero-downtime cutover.',
     ],
   },
