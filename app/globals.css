@@ -1,0 +1,116 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --ink: #0b1220;
+  --ink-muted: #243041;
+  --paper: #f3f5f7;
+  --paper-deep: #e4e8ee;
+  --accent: #2c4a36;
+  --accent-soft: #c5d6cb;
+  --line: rgba(11, 18, 32, 0.18);
+}
+
+@layer base {
+  * {
+    @apply border-[color:var(--line)];
+  }
+
+  html {
+    @apply scroll-smooth;
+    overflow-x: clip;
+  }
+
+  body {
+    @apply bg-[color:var(--paper)] text-[color:var(--ink)] antialiased;
+    overflow-x: clip;
+    background-image: radial-gradient(
+        ellipse 120% 80% at 10% -10%,
+        rgba(44, 74, 54, 0.1),
+        transparent 55%
+      ),
+      radial-gradient(
+        ellipse 90% 60% at 100% 0%,
+        rgba(11, 18, 32, 0.05),
+        transparent 50%
+      ),
+      linear-gradient(180deg, #f8f9fb 0%, var(--paper) 40%, #eef1f4 100%);
+  }
+
+  ::selection {
+    background: var(--accent-soft);
+    color: var(--ink);
+  }
+}
+
+@layer utilities {
+  .section-pad {
+    @apply px-5 py-20 sm:px-8 md:px-12 lg:px-16;
+  }
+
+  .content-width {
+    @apply mx-auto w-full max-w-5xl;
+  }
+
+  .section-label {
+    @apply font-mono text-xs font-medium uppercase tracking-[0.22em] text-[color:var(--accent)];
+  }
+
+  .section-label-inverse {
+    @apply font-mono text-xs font-medium uppercase tracking-[0.22em] text-accent-soft;
+  }
+
+  .section-title {
+    @apply text-balance font-display text-3xl tracking-tight text-[color:var(--ink)] md:text-4xl;
+  }
+
+  .body-copy {
+    @apply text-pretty text-base leading-relaxed text-[color:var(--ink-muted)] md:text-lg;
+  }
+
+  .cta-solid {
+    @apply inline-flex items-center justify-center bg-white px-5 py-3 font-mono text-xs uppercase tracking-[0.18em] text-ink transition hover:bg-accent-soft sm:justify-start;
+  }
+
+  .cta-ghost {
+    @apply inline-flex items-center justify-center border border-white/30 px-5 py-3 font-mono text-xs uppercase tracking-[0.18em] text-white transition hover:border-accent-soft hover:text-accent-soft sm:justify-start;
+  }
+
+  .rise {
+    animation: rise 0.55s cubic-bezier(0.22, 1, 0.36, 1) both;
+  }
+
+  .reveal-ready {
+    opacity: 1;
+    transform: none;
+  }
+
+  .reveal-pending {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+
+  .reveal-pending.rise {
+    opacity: 1;
+    transform: none;
+  }
+
+  @keyframes rise {
+    from {
+      opacity: 0;
+      transform: translateY(20px);
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .rise {
+      animation: none;
+    }
+
+    .reveal-pending {
+      opacity: 1;
+      transform: none;
+    }
+  }
+}
