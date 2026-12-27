@@ -1,6 +1,6 @@
 'use client'
 
-import { education, languages } from '@/data/cv'
+import { certifications, education, languages } from '@/data/cv'
 import { Reveal } from '@/components/Reveal'
 
 export default function Background() {
@@ -9,7 +9,7 @@ export default function Background() {
       <div className="content-width">
         <Reveal>
           <p className="section-label">Background</p>
-          <h2 className="section-title mt-3">Education & languages</h2>
+          <h2 className="section-title mt-3">Education, certifications & languages</h2>
         </Reveal>
 
         <ul className="mt-10 space-y-10">
@@ -27,6 +27,29 @@ export default function Background() {
         </ul>
 
         <Reveal delay={0.1}>
+          <div className="mt-14 border-t border-[color:var(--line)] pt-10">
+            <p className="font-mono text-xs uppercase tracking-[0.16em] text-ink-muted">
+              Certifications
+            </p>
+            <ul className="mt-6 space-y-6">
+              {certifications.map((certification) => (
+                <li key={certification.name}>
+                  <p className="font-display text-xl tracking-tight text-ink">
+                    {certification.name}
+                  </p>
+                  <p className="mt-2 font-medium text-ink">
+                    {certification.issuer}
+                  </p>
+                  <p className="mt-2 font-mono text-xs uppercase tracking-[0.16em] text-ink-muted">
+                    {certification.date}
+                  </p>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </Reveal>
+
+        <Reveal delay={0.14}>
           <div className="mt-14 border-t border-[color:var(--line)] pt-10">
             <p className="font-mono text-xs uppercase tracking-[0.16em] text-ink-muted">
               Languages

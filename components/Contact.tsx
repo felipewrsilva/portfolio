@@ -12,6 +12,11 @@ const links = [
     value: displayHost(profile.linkedin),
     href: profile.linkedin,
   },
+  {
+    label: 'GitHub',
+    value: displayHost(profile.github),
+    href: profile.github,
+  },
 ]
 
 export default function Contact() {
@@ -29,7 +34,7 @@ export default function Contact() {
               id="contact-heading"
               className="mt-3 text-balance font-display text-3xl tracking-tight md:text-4xl"
             >
-              Hiring for a senior .NET role?
+              Hiring for a senior .NET or full-stack role?
             </h2>
             <p className="mt-4 max-w-prose text-pretty text-base text-white/90">
               {profile.contactBrief}
@@ -52,7 +57,7 @@ export default function Contact() {
             </div>
           </Reveal>
 
-          <ul className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+          <ul className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
             {links.map((link) => (
               <li key={link.label} className="min-w-0">
                 <p className="font-mono text-xs font-medium uppercase tracking-[0.18em] text-white/75">

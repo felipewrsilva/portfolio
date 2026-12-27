@@ -14,8 +14,9 @@ export default function Technologies() {
           <h2 className="section-title mt-3">Core stack</h2>
           <p className="body-copy mt-4 max-w-prose">
             Languages and platforms I use to design, modernize, and operate
-            production systems. REST APIs, React, AWS, SQL Server, MongoDB,
-            and CI/CD sit with the backend and data work.
+            production systems. REST APIs, React, Azure, AWS, SQL Server,
+            PostgreSQL, MongoDB, and CI/CD sit with the backend and data work.
+            Kubernetes is part of the IQVIA and Afya work.
           </p>
         </Reveal>
         <div className="mt-12 grid gap-10 sm:grid-cols-2 lg:grid-cols-4">

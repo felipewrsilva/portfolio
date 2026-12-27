@@ -3,6 +3,7 @@ import { dirname, join, resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
 
 import {
+  certifications as baseCertifications,
   education as baseEducation,
   experience as baseExperience,
   languages as baseLanguages,
@@ -33,6 +34,7 @@ type CvData = {
   resumeSkills: SkillGroups
   experience: ExperienceRole[]
   education: typeof baseEducation
+  certifications: typeof baseCertifications
   languages: typeof baseLanguages
 }
 
@@ -46,6 +48,7 @@ function loadCvData(): CvData {
       resumeSkills: baseResumeSkills,
       experience: baseExperience,
       education: baseEducation,
+      certifications: baseCertifications,
       languages: baseLanguages,
     }
   }
@@ -60,6 +63,7 @@ function loadCvData(): CvData {
     resumeSkills: parsed.resumeSkills ?? baseResumeSkills,
     experience: parsed.experience ?? baseExperience,
     education: parsed.education ?? baseEducation,
+    certifications: parsed.certifications ?? baseCertifications,
     languages: parsed.languages ?? baseLanguages,
   }
 }
@@ -70,6 +74,7 @@ const {
   resumeSkills,
   experience,
   education,
+  certifications,
   languages,
 } = loadCvData()
 
@@ -79,8 +84,8 @@ const MARGIN_X = 58
 const MARGIN_TOP = 46
 const MARGIN_BOTTOM = 48
 const CONTENT_WIDTH = PAGE_WIDTH - MARGIN_X * 2
-const BODY_SIZE = 9.5
-const BODY_LEADING = 14.6
+const BODY_SIZE = 9.2
+const BODY_LEADING = 13.6
 const SKILL_LABEL_GAP = 16
 
 const INK: [number, number, number] = [0.04, 0.07, 0.13]
@@ -124,6 +129,7 @@ type Doc = {
     phone: string
     email: string
     linkedin: string
+    github: string
     website: string
   }
   sections: Section[]
@@ -277,6 +283,7 @@ function buildDoc(): Doc {
       phone: profile.phone,
       email: profile.email,
       linkedin: profile.linkedin.replace(/^https?:\/\//, ''),
+      github: profile.github.replace(/^https?:\/\//, ''),
       website: profile.siteUrl.replace(/^https?:\/\//, ''),
     },
     sections: [
@@ -309,10 +316,21 @@ function buildDoc(): Doc {
         })),
       },
       {
-        title: 'LANGUAGES',
-        blocks: languages.map((language) =>
-          labelledBlock(language.name, language.level),
+        title: 'CERTIFICATIONS',
+        blocks: certifications.map((entry) =>
+          paragraphBlock(`${entry.name}, ${entry.issuer}, ${entry.date}`),
         ),
+        entries: [],
+      },
+      {
+        title: 'LANGUAGES',
+        blocks: [
+          paragraphBlock(
+            languages
+              .map((language) => `${language.name}: ${language.level}`)
+              .join('  |  '),
+          ),
+        ],
         entries: [],
       },
     ],
@@ -418,6 +436,7 @@ function drawHeader(header: Doc['header']) {
     { text: header.phone, uri: `tel:${header.phone.replace(/[^\d+]/g, '')}` },
     { text: header.email, uri: `mailto:${header.email}` },
     { text: header.linkedin, uri: `https://${header.linkedin}` },
+    { text: header.github, uri: `https://${header.github}` },
     { text: header.website, uri: `https://${header.website}` },
   ].filter((item) => item.text)
 
@@ -449,7 +468,7 @@ function drawSectionTitle(title: string) {
   drawText(title, MARGIN_X, cursorY, 8.4, ACCENT, { bold: true, tracking: 1.5 })
   cursorY -= 7
   drawRule(cursorY, RULE_SOFT, 0.55)
-  cursorY -= 16
+  cursorY -= 12
 }
 
 function drawParagraph(
@@ -550,7 +569,7 @@ function drawEntry(entry: Entry) {
     else drawParagraph(block.runs, { gap: 6 })
   })
 
-  cursorY -= 6
+  cursorY -= 4
 }
 
 const doc = buildDoc()
