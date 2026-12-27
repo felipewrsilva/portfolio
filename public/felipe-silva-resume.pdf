@@ -15,7 +15,7 @@ endobj
 << /Title (FELIPE SILVA - Senior Software Engineer \(.NET / Full-Stack\)) /Author (FELIPE SILVA) /Subject (C# | .NET 8 | ASP.NET Core | React | Azure | SQL Server | PostgreSQL | Kubernetes) /Creator (data/cv.ts) /Producer (portfolio resume builder) >>
 endobj
 6 0 obj
-<< /Length 7682 >>
+<< /Length 7669 >>
 stream
 BT 0.040 0.070 0.130 rg 0.90 Tc
 /F2 20 Tf
@@ -138,7 +138,7 @@ ET
 BT 0.040 0.070 0.130 rg 0 Tc
 /F1 9.2 Tf
 1 0 0 1 130.74 510.00 Tm
-(.NET, .NET 8, ASP.NET Core, Web API, REST APIs, EF Core, Identity, DDD, CQRS, Clean) Tj
+(.NET, .NET 8, ASP.NET Core, Web API, REST APIs, EF Core, ASP.NET Identity, DDD, CQRS, Clean) Tj
 ET
 BT 0.040 0.070 0.130 rg 0 Tc
 /F1 9.2 Tf
@@ -163,12 +163,12 @@ ET
 BT 0.040 0.070 0.130 rg 0 Tc
 /F1 9.2 Tf
 1 0 0 1 130.74 461.20 Tm
-(SQL Server, PostgreSQL, MySQL, Azure, AWS, MongoDB, Redis, Azure Managed Redis, RabbitMQ,) Tj
+(SQL Server, PostgreSQL, MySQL, Azure, AWS, MongoDB, Redis, RabbitMQ, Azure Service Bus,) Tj
 ET
 BT 0.040 0.070 0.130 rg 0 Tc
 /F1 9.2 Tf
 1 0 0 1 130.74 447.60 Tm
-(Azure Service Bus, MassTransit, Wolverine, Kafka, Kubernetes) Tj
+(MassTransit, Wolverine, Kafka, Kubernetes) Tj
 ET
 BT 0.170 0.290 0.210 rg 0 Tc
 /F2 9.2 Tf
@@ -657,11 +657,11 @@ xref
 0000000232 00000 n 
 0000000334 00000 n 
 0000000601 00000 n 
-0000008335 00000 n 
-0000009177 00000 n 
-0000016304 00000 n 
+0000008322 00000 n 
+0000009164 00000 n 
+0000016291 00000 n 
 trailer
 << /Size 10 /Root 1 0 R /Info 5 0 R >>
 startxref
-16440
+16427
 %%EOF

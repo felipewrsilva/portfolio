@@ -37,7 +37,7 @@ export const resumeSkills = {
     'Web API',
     'REST APIs',
     'EF Core',
-    'Identity',
+    'ASP.NET Identity',
     'DDD',
     'CQRS',
     'Clean Architecture',
@@ -54,7 +54,6 @@ export const resumeSkills = {
     'AWS',
     'MongoDB',
     'Redis',
-    'Azure Managed Redis',
     'RabbitMQ',
     'Azure Service Bus',
     'MassTransit',
@@ -139,7 +138,6 @@ export const technologies = {
     'Azure Functions',
     'Azure Blob Storage',
     'Azure Service Bus',
-    'Azure Managed Redis',
     'Databricks',
     'MongoDB',
     'Redis',
@@ -179,7 +177,7 @@ export const experience: ExperienceRole[] = [
     industry: 'Healthcare technology',
     audience: 'Pharmaceutical and healthcare data customers',
     overview:
-      'Full-stack and backend engineer for high-volume healthcare data. Stack across the role: C#, ASP.NET Core Web API, TypeScript, Razor Pages, Entity Framework Core, ASP.NET Core Identity, SQL Server, T-SQL, PostgreSQL, MySQL, Redis, MongoDB, RabbitMQ, Kubernetes, microservices, DDD, Clean Architecture, CQRS, REST APIs, Azure App Service, Azure Functions, AWS (Lambda, SQS, SNS, S3, ECS, Fargate, EC2, API Gateway, CloudWatch, RDS), Docker, GitLab CI/CD, Azure DevOps, NUnit, and xUnit. Later work added React and Next.js operator UIs, Playwright, .NET 8, and Wolverine.',
+      'Full-stack and backend engineer for high-volume healthcare data. Stack across the role: C#, ASP.NET Core Web API, TypeScript, Razor Pages, Entity Framework Core, ASP.NET Core Identity, SQL Server, T-SQL, PostgreSQL, MySQL, Redis, RabbitMQ, Kubernetes, microservices, DDD, Clean Architecture, CQRS, REST APIs, Azure App Service, Azure Functions, AWS (Lambda, SQS, SNS, S3, ECS, Fargate, EC2, API Gateway, CloudWatch, RDS), Docker, GitLab CI/CD, Azure DevOps, NUnit, and xUnit. Later work added React and Next.js operator UIs, MongoDB, Playwright, .NET 8, and Wolverine.',
     bullets: [
       'Cut largest-file runtime from 3+ hours or failure to under 20 minutes on a C#, .NET, EF Core, and SQL Server ingestion path under deadlock and timeout pressure.',
       'Built ASP.NET Core REST APIs and React and Next.js operator UIs with TypeScript for the last 5 years. Modernized older operator screens and improved UI flow and performance. Also shipped Razor Pages tooling with Identity, CQRS, jQuery, and AdminLTE, and maintained Angular screens.',

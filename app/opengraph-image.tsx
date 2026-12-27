@@ -56,7 +56,7 @@ export default function OpenGraphImage() {
               color: '#E4E8EE',
             }}
           >
-            Senior Software Engineer
+            {profile.title}
           </div>
           <div
             style={{

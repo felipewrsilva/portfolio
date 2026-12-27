@@ -27,6 +27,9 @@ export default function Hero() {
               at {profile.company}
             </span>
           </span>
+          <span className="mt-3 block font-mono text-sm uppercase tracking-[0.12em] text-white/70">
+            {profile.location}
+          </span>
         </h1>
 
         <ul
