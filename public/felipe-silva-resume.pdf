@@ -15,7 +15,7 @@ endobj
 << /Title (FELIPE SILVA - Senior Software Engineer \(.NET / Full-Stack\)) /Author (FELIPE SILVA) /Subject (C# | .NET 8 | ASP.NET Core | React | Azure | SQL Server | PostgreSQL | Kubernetes) /Creator (data/cv.ts) /Producer (portfolio resume builder) >>
 endobj
 6 0 obj
-<< /Length 7680 >>
+<< /Length 7700 >>
 stream
 BT 0.040 0.070 0.130 rg 0.90 Tc
 /F2 20 Tf
@@ -97,22 +97,22 @@ ET
 BT 0.040 0.070 0.130 rg 0 Tc
 /F1 9.2 Tf
 1 0 0 1 58.00 613.00 Tm
-(Senior .NET and full-stack engineer in Madrid with 10+ years in C#, SQL Server, and REST APIs. At IQVIA I ship .NET 8) Tj
+(Senior .NET and full-stack engineer in Madrid with 10+ years in C# and REST APIs. SQL Server at Fidelis and IQVIA. At) Tj
 ET
 BT 0.040 0.070 0.130 rg 0 Tc
 /F1 9.2 Tf
 1 0 0 1 58.00 599.40 Tm
-(APIs, microservices, and React UIs with ASP.NET Core, AWS, Azure, MongoDB, RabbitMQ, Wolverine, PostgreSQL,) Tj
+(IQVIA I ship .NET 8 APIs, microservices, and React UIs with ASP.NET Core, AWS, Azure, MongoDB, RabbitMQ,) Tj
 ET
 BT 0.040 0.070 0.130 rg 0 Tc
 /F1 9.2 Tf
 1 0 0 1 58.00 585.80 Tm
-(and Kubernetes. Earlier roles used Kafka, Azure Service Bus, MassTransit, Redis, and MySQL. Delivery includes CI/CD,) Tj
+(Wolverine, PostgreSQL, and Kubernetes. Earlier roles used Kafka, Azure Service Bus, MassTransit, Redis, and MySQL.) Tj
 ET
 BT 0.040 0.070 0.130 rg 0 Tc
 /F1 9.2 Tf
 1 0 0 1 58.00 572.20 Tm
-(NUnit, xUnit, Playwright at IQVIA, DDD, and legacy modernization.) Tj
+(Delivery includes CI/CD, NUnit, xUnit, Playwright at IQVIA, DDD, and legacy modernization.) Tj
 ET
 BT 0.170 0.290 0.210 rg 1.50 Tc
 /F2 8.4 Tf
@@ -345,7 +345,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 6 0 R /Annots [<< /Type /Annot /Subtype /Link /Rect [122.85 678.00 190.04 689.00] /Border [0 0 0] /A << /S /URI /URI (tel:+34657990070) >> >> << /Type /Annot /Subtype /Link /Rect [201.84 678.00 301.37 689.00] /Border [0 0 0] /A << /S /URI /URI (mailto:contact@felipewrsilva.dev) >> >> << /Type /Annot /Subtype /Link /Rect [313.17 678.00 419.26 689.00] /Border [0 0 0] /A << /S /URI /URI (https://linkedin.com/in/felipewrsilva) >> >> << /Type /Annot /Subtype /Link /Rect [431.06 678.00 522.34 689.00] /Border [0 0 0] /A << /S /URI /URI (https://github.com/felipewrsilva) >> >> << /Type /Annot /Subtype /Link /Rect [58.00 666.00 121.08 677.00] /Border [0 0 0] /A << /S /URI /URI (https://felipewrsilva.dev) >> >>] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> >>
 endobj
 8 0 obj
-<< /Length 7101 >>
+<< /Length 7139 >>
 stream
 BT 0.040 0.070 0.130 rg 0 Tc
 /F2 11 Tf
@@ -380,12 +380,12 @@ ET
 BT 0.040 0.070 0.130 rg 0 Tc
 /F1 9.2 Tf
 1 0 0 1 72.00 698.90 Tm
-(Built partner REST APIs and moved async work to AWS Lambda, SNS, and SQS service boundaries, cutting) Tj
+(Built partner REST APIs in C#, .NET, ASP.NET, and SQL Server, and moved async work to AWS Lambda, SNS, and) Tj
 ET
 BT 0.040 0.070 0.130 rg 0 Tc
 /F1 9.2 Tf
 1 0 0 1 72.00 685.30 Tm
-(recurring integration defects.) Tj
+(SQS service boundaries, cutting recurring integration defects.) Tj
 ET
 BT 0.170 0.290 0.210 rg 0 Tc
 /F1 9.2 Tf
@@ -657,11 +657,11 @@ xref
 0000000232 00000 n 
 0000000334 00000 n 
 0000000601 00000 n 
-0000008333 00000 n 
-0000009175 00000 n 
-0000016328 00000 n 
+0000008353 00000 n 
+0000009195 00000 n 
+0000016386 00000 n 
 trailer
 << /Size 10 /Root 1 0 R /Info 5 0 R >>
 startxref
-16464
+16522
 %%EOF

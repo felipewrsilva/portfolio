@@ -12,7 +12,7 @@ export const profile = {
   seoTitle:
     'Felipe Silva | Senior Software Engineer (.NET / Full-Stack) | Madrid, Remote EU',
   seoDescription:
-    'Senior .NET and full-stack engineer in Madrid with 10+ years in C#, SQL Server, and REST APIs. ASP.NET Core, React, Azure, AWS, PostgreSQL, Kubernetes, MongoDB, CI/CD, healthcare data, security, and SaaS. Covers EU hours with US Eastern overlap.',
+    'Senior .NET and full-stack engineer in Madrid with 10+ years in C# and REST APIs. SQL Server at Fidelis and IQVIA. ASP.NET Core, React, Azure, AWS, PostgreSQL, Kubernetes, MongoDB, CI/CD, healthcare data, security, and SaaS. Covers EU hours with US Eastern overlap.',
   contactBrief:
     'Send the role, stack, and timezone you need covered. I reply within one business day.',
   phone: '+34 657 99 00 70',
@@ -25,7 +25,7 @@ export const profile = {
 }
 
 export const summary = [
-  'Senior .NET and full-stack engineer in Madrid with 10+ years in C#, SQL Server, and REST APIs. At IQVIA I ship .NET 8 APIs, microservices, and React UIs with ASP.NET Core, AWS, Azure, MongoDB, RabbitMQ, Wolverine, PostgreSQL, and Kubernetes. Earlier roles used Kafka, Azure Service Bus, MassTransit, Redis, and MySQL. Delivery includes CI/CD, NUnit, xUnit, Playwright at IQVIA, DDD, and legacy modernization.',
+  'Senior .NET and full-stack engineer in Madrid with 10+ years in C# and REST APIs. SQL Server at Fidelis and IQVIA. At IQVIA I ship .NET 8 APIs, microservices, and React UIs with ASP.NET Core, AWS, Azure, MongoDB, RabbitMQ, Wolverine, PostgreSQL, and Kubernetes. Earlier roles used Kafka, Azure Service Bus, MassTransit, Redis, and MySQL. Delivery includes CI/CD, NUnit, xUnit, Playwright at IQVIA, DDD, and legacy modernization.',
 ]
 
 export const resumeSkills = {
@@ -198,10 +198,10 @@ export const experience: ExperienceRole[] = [
     industry: 'Enterprise security',
     audience: 'Enterprise customers on multiple operating systems',
     overview:
-      'Backend engineer on a cross-platform enterprise security product. Stack: REST APIs, AWS Lambda, SNS, SQS, MFA, DDD, NUnit, and xUnit. Security work followed OWASP practices.',
+      'Backend engineer on a cross-platform enterprise security product. Stack: C#, .NET, ASP.NET, SQL Server, REST APIs, AWS Lambda, SNS, SQS, MFA, DDD, NUnit, and xUnit. Security work followed OWASP practices.',
     bullets: [
       'Led the backend OS migration so the product ran in customer environments that previously blocked upgrades.',
-      'Built partner REST APIs and moved async work to AWS Lambda, SNS, and SQS service boundaries, cutting recurring integration defects.',
+      'Built partner REST APIs in C#, .NET, ASP.NET, and SQL Server, and moved async work to AWS Lambda, SNS, and SQS service boundaries, cutting recurring integration defects.',
       'Implemented or integrated MFA. Applied OWASP security practices, DDD, NUnit, xUnit, and legacy modernization.',
     ],
   },
