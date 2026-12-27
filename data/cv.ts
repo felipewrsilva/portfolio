@@ -1,18 +1,18 @@
 export const profile = {
   name: 'Felipe Silva',
   title: 'Senior Software Engineer (.NET / Full-Stack)',
-  focus: ['C#', '.NET', 'SQL Server', 'Azure', 'React'] as const,
+  focus: ['C#', '.NET', 'React', 'AWS', 'SQL Server'] as const,
   resumeFocus:
-    'C# | .NET | ASP.NET Core | REST APIs | SQL Server | EF Core | Azure | React | TypeScript | Docker | CI/CD',
+    'C# | .NET | ASP.NET Core | REST APIs | React | AWS | SQL Server | MongoDB | TypeScript | Docker | CI/CD',
   tagline:
-    'I build and operate .NET, REST API, and SQL\u00A0Server platforms that carry real production load. That includes Azure, CI/CD, EF Core, and ASP.NET Core operator UIs. At IQVIA the work is healthcare data under volume. At Afya the work was edtech checkout and revenue integrations on Next.js and AWS.',
+    'I build and operate .NET, React, and AWS systems that carry real production load. At IQVIA that includes REST APIs, microservices, SQL Server, MongoDB, and React operator UIs. At Afya the work was checkout and revenue integrations on Next.js and AWS.',
   company: 'IQVIA',
   location: 'Madrid, Spain',
   siteUrl: 'https://felipewrsilva.dev',
   seoTitle:
     'Felipe Silva | Senior Software Engineer (.NET) | Madrid, Remote EU/US',
   seoDescription:
-    'Senior .NET engineer in Madrid with 10+ years in C#, ASP.NET Core, SQL Server, and REST APIs. Azure, React, CI/CD, healthcare data, security, and SaaS. Covers EU hours with US Eastern overlap.',
+    'Senior .NET engineer in Madrid with 10+ years in C#, ASP.NET Core, SQL Server, and REST APIs. React, AWS, MongoDB, CI/CD, healthcare data, security, and SaaS. Covers EU hours with US Eastern overlap.',
   contactBrief:
     'Send the role, stack, and timezone you need covered. I reply within one business day.',
   phone: '+34 657 99 00 70',
@@ -25,7 +25,7 @@ export const profile = {
 }
 
 export const summary = [
-  'Senior .NET engineer in Madrid with 10+ years in C#, ASP.NET Core, SQL Server, and REST APIs. I own production backends end to end: Azure, EF Core, Docker where the delivery path needs it, GitLab CI/CD and Azure DevOps, code review, and mentoring on the team path. Full-stack when the product needs one owner: checkout, payments, and Salesforce/RM integrations in React, Next.js, and TypeScript at Afya, plus Razor Pages operator UIs at IQVIA. Day-to-day delivery includes AI coding assistants (Copilot and similar) on .NET work.',
+  'Senior .NET engineer in Madrid with 10+ years in C#, ASP.NET Core, SQL Server, and REST APIs. At IQVIA I design and ship .NET APIs, microservices, and React and Next.js operator UIs, with AWS, MongoDB, SQL Server, and event-driven RabbitMQ flows. I own production delivery end to end: Azure, CI/CD, code review, incident work, and mentoring. Earlier, at Afya, I worked on checkout, payments, and Salesforce/RM integrations in React, Next.js, and TypeScript. Day-to-day delivery includes AI coding assistants on .NET work.',
 ]
 
 export const resumeSkills = {
@@ -47,8 +47,9 @@ export const resumeSkills = {
   'Cloud & data': [
     'SQL Server',
     'Azure (App Service, Functions, Blob, SQL)',
-    'AWS (Lambda, SNS, SQS)',
+    'AWS (Lambda, SQS, SNS, S3, ECS, Fargate, EC2, RDS)',
     'MongoDB',
+    'RabbitMQ',
   ],
   Delivery: [
     'GitLab CI/CD',
@@ -100,6 +101,7 @@ export const technologies = {
     'ASP.NET Core Identity',
     'CQRS',
     'Clean Architecture',
+    'Microservices',
     'Docker',
     'Node.js',
     'GitLab CI/CD',
@@ -115,10 +117,18 @@ export const technologies = {
     'Azure Blob Storage',
     'Databricks',
     'MongoDB',
+    'RabbitMQ',
     'AWS',
     'AWS Lambda',
     'AWS SNS',
     'AWS SQS',
+    'AWS S3',
+    'AWS ECS',
+    'AWS Fargate',
+    'AWS EC2',
+    'AWS API Gateway',
+    'AWS CloudWatch',
+    'AWS RDS',
   ],
 } as const
 
@@ -140,10 +150,14 @@ export const experience: ExperienceRole[] = [
     industry: 'Healthcare technology',
     audience: 'Pharmaceutical and healthcare data customers',
     overview:
-      'Backend and data platform engineer for high-volume healthcare data. Stack: C#, .NET, ASP.NET Core Web API, Razor Pages, Entity Framework Core, ASP.NET Core Identity, SQL Server, T-SQL, Clean Architecture, CQRS, REST APIs, Azure App Service, Azure Functions, Docker where packaging helps delivery, GitLab CI/CD, and Azure DevOps.',
+      'Full-stack and backend engineer for high-volume healthcare data. Stack: C#, .NET, ASP.NET Core Web API, React, Next.js, TypeScript, Razor Pages, Entity Framework Core, ASP.NET Core Identity, SQL Server, T-SQL, MongoDB, RabbitMQ, microservices, Clean Architecture, CQRS, REST APIs, Azure App Service, Azure Functions, AWS (Lambda, SQS, SNS, S3, ECS, Fargate, EC2, API Gateway, CloudWatch, RDS), Docker, GitLab CI/CD, and Azure DevOps.',
     bullets: [
       'Cut largest-file runtime from 3+ hours or failure to under 20 minutes on a C#, .NET, EF Core, and SQL Server ingestion path under deadlock and timeout pressure.',
-      'Built ASP.NET Core REST APIs and Razor Pages operator tooling with Identity, CQRS, jQuery, and AdminLTE for production operators.',
+      'Built ASP.NET Core REST APIs and production operator UIs in React and Next.js with TypeScript for the last 5 years. Modernized older operator screens and improved UI flow and performance. Also shipped Razor Pages tooling with Identity, CQRS, jQuery, and AdminLTE.',
+      'Worked on microservices and distributed APIs, and took part in designing and splitting those services.',
+      'Used AWS Lambda, SQS, SNS, S3, ECS, Fargate, EC2, API Gateway, CloudWatch, and RDS with the .NET platform.',
+      'Used MongoDB in production for the last 5 years: collection modeling, indexes, and query performance.',
+      'Used RabbitMQ and event-driven flows with retries and dead-letter queues.',
       'Shipped a live extract path in Go, Azure Functions, Blob Storage, and Databricks that replaced SSIS and a manual CSV path. Cut routine production support time by 75%.',
       'Ran GitLab CI/CD and Azure DevOps for app and SQL Server schema delivery, with code review on the same path as application changes.',
       'Mentored peers on production RCA and delivery standards while owning live ingestion and extract paths under volume.',
@@ -160,6 +174,7 @@ export const experience: ExperienceRole[] = [
     bullets: [
       'Led the backend OS migration so the product ran in customer environments that previously blocked upgrades.',
       'Built partner REST APIs and moved async work to AWS Lambda, SNS, and SQS service boundaries, cutting recurring integration defects.',
+      'Implemented or integrated MFA on the enterprise security product.',
     ],
   },
   {
@@ -169,7 +184,7 @@ export const experience: ExperienceRole[] = [
     industry: 'Healthcare education',
     audience: 'Healthcare education checkout, payments, and revenue integrations',
     overview:
-      'Full-stack engineer on checkout, payments, and revenue integrations. Stack: TypeScript, Next.js, React, Node.js, MongoDB, REST APIs, AWS Lambda, SQS, Salesforce, and TOTVS RM.',
+      'Full-stack engineer on checkout, payments, and revenue integrations. Stack: TypeScript, Next.js, React, Node.js, MongoDB, REST APIs, AWS Lambda, SQS, Salesforce, Payment Layer, and TOTVS RM.',
     bullets: [
       'Owned checkout and post-purchase revenue (discounts, coupons, payment rules) in TypeScript, Next.js, React, Node.js serverless, MongoDB, and AWS, including payments, contracts, and production support.',
       'Led unified and bundle commerce across checkout, Payment Layer, Salesforce, and TOTVS RM so mixed one-shot plus recurring orders kept consistent contract and installment payloads.',
@@ -219,7 +234,7 @@ export const education = [
 ]
 
 export const languages = [
-  { name: 'English', level: 'Conversational' },
+  { name: 'English', level: 'C2' },
   { name: 'Portuguese', level: 'Native' },
   { name: 'Spanish', level: 'Conversational' },
 ] as const
