@@ -136,7 +136,7 @@ export const experience: ExperienceRole[] = [
   {
     company: 'IQVIA',
     role: 'Senior Software Engineer',
-    period: 'August 2020 - Present',
+    period: 'November 2019 - Present',
     industry: 'Healthcare technology',
     audience: 'Pharmaceutical and healthcare data customers',
     overview:
@@ -152,7 +152,7 @@ export const experience: ExperienceRole[] = [
   {
     company: 'Fidelis Security',
     role: 'Senior Software Engineer',
-    period: 'April 2018 - July 2020',
+    period: 'April 2018 - October 2019',
     industry: 'Enterprise security',
     audience: 'Enterprise customers on multiple operating systems',
     overview:
