@@ -179,7 +179,7 @@ export const experience: ExperienceRole[] = [
     industry: 'Healthcare technology',
     audience: 'Pharmaceutical and healthcare data customers',
     overview:
-      'Full-stack and backend engineer for high-volume healthcare data. Stack: C#, .NET 8, ASP.NET Core Web API, React, Next.js, TypeScript, Razor Pages, Entity Framework Core, ASP.NET Core Identity, SQL Server, T-SQL, PostgreSQL, MySQL, Redis, MongoDB, RabbitMQ, Wolverine, Kubernetes, microservices, DDD, Clean Architecture, CQRS, REST APIs, Azure App Service, Azure Functions, AWS (Lambda, SQS, SNS, S3, ECS, Fargate, EC2, API Gateway, CloudWatch, RDS), Docker, GitLab CI/CD, Azure DevOps, NUnit, xUnit, and Playwright.',
+      'Full-stack and backend engineer for high-volume healthcare data. Stack across the role: C#, ASP.NET Core Web API, TypeScript, Razor Pages, Entity Framework Core, ASP.NET Core Identity, SQL Server, T-SQL, PostgreSQL, MySQL, Redis, MongoDB, RabbitMQ, Kubernetes, microservices, DDD, Clean Architecture, CQRS, REST APIs, Azure App Service, Azure Functions, AWS (Lambda, SQS, SNS, S3, ECS, Fargate, EC2, API Gateway, CloudWatch, RDS), Docker, GitLab CI/CD, Azure DevOps, NUnit, and xUnit. Later work added React and Next.js operator UIs, Playwright, .NET 8, and Wolverine.',
     bullets: [
       'Cut largest-file runtime from 3+ hours or failure to under 20 minutes on a C#, .NET, EF Core, and SQL Server ingestion path under deadlock and timeout pressure.',
       'Built ASP.NET Core REST APIs and React and Next.js operator UIs with TypeScript for the last 5 years. Modernized older operator screens and improved UI flow and performance. Also shipped Razor Pages tooling with Identity, CQRS, jQuery, and AdminLTE, and maintained Angular screens.',
@@ -188,7 +188,7 @@ export const experience: ExperienceRole[] = [
       'Used MongoDB in production for the last 5 years: collection modeling, indexes, and query performance.',
       'Used RabbitMQ and event-driven flows with retries and dead-letter queues.',
       'Shipped a live extract path in Go, Azure Functions, Blob Storage, and Databricks that replaced SSIS and a manual CSV path. Cut routine production support time by 75%.',
-      'Ran GitLab CI/CD and Azure DevOps, with NUnit, xUnit, and Playwright tests, DDD, and legacy modernization.',
+      'Ran GitLab CI/CD and Azure DevOps, with NUnit and xUnit tests, DDD, and legacy modernization. Later IQVIA work also used Playwright.',
       'Mentored peers on production RCA and delivery standards while owning live ingestion and extract paths under volume.',
     ],
   },
@@ -213,9 +213,9 @@ export const experience: ExperienceRole[] = [
     industry: 'Healthcare education',
     audience: 'Healthcare education checkout, payments, and revenue integrations',
     overview:
-      'Full-stack engineer on checkout, payments, and revenue integrations. Stack: TypeScript, Next.js, React, Node.js, MongoDB, PostgreSQL, MySQL, Redis, RabbitMQ, Kafka, Azure Service Bus, MassTransit, Kubernetes, REST APIs, AWS Lambda, SQS, Salesforce, Payment Layer, and TOTVS RM.',
+      'Full-stack engineer on checkout, payments, and revenue integrations. Stack: TypeScript, React, Node.js, MongoDB, PostgreSQL, MySQL, Redis, RabbitMQ, Kafka, Azure Service Bus, MassTransit, Kubernetes, REST APIs, AWS Lambda, SQS, Salesforce, Payment Layer, and TOTVS RM.',
     bullets: [
-      'Owned checkout and post-purchase revenue (discounts, coupons, payment rules) in TypeScript, Next.js, React, Node.js serverless, MongoDB, and AWS, including payments, contracts, and production support.',
+      'Owned checkout and post-purchase revenue (discounts, coupons, payment rules) in TypeScript, React, Node.js serverless, MongoDB, and AWS, including payments, contracts, and production support.',
       'Led unified and bundle commerce across checkout, Payment Layer, Salesforce, and TOTVS RM so mixed one-shot plus recurring orders kept consistent contract and installment payloads.',
       'Operated ~200k+ monthly order and contract sync events to Salesforce and Payment Layer, plus ~60k-90k RM installment syncs, with lock-aware retry and requeue.',
       'Cut Salesforce coupon sync DLQ peaks from ~15k messages to the low hundreds under burst traffic, and kept the recurring-payment SQS DLQ at zero backlog.',
