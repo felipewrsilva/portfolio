@@ -81,6 +81,13 @@ export default function Hero() {
           >
             Resume
           </a>
+          <a
+            href={profile.onePagerPdf}
+            download
+            className="cta-ghost"
+          >
+            One-pager
+          </a>
         </div>
       </div>
     </section>

@@ -1,6 +1,7 @@
 import SiteHeader from '@/components/SiteHeader'
 import Hero from '@/components/Hero'
 import Summary from '@/components/Summary'
+import OnePager from '@/components/OnePager'
 import FeaturedCase from '@/components/FeaturedCase'
 import Technologies from '@/components/Technologies'
 import Experience from '@/components/Experience'
@@ -13,6 +14,7 @@ export default function Home() {
       <SiteHeader />
       <Hero />
       <Summary />
+      <OnePager />
       <FeaturedCase />
       <Experience />
       <Technologies />

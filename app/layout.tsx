@@ -70,7 +70,6 @@ export default function RootLayout({
     email: profile.email,
     address: {
       '@type': 'PostalAddress',
-      addressLocality: 'Madrid',
       addressCountry: 'ES',
     },
     worksFor: {

@@ -43,7 +43,7 @@ export default function OpenGraphImage() {
             fontFamily: 'ui-monospace, monospace',
           }}
         >
-          Madrid
+          Spain
         </div>
         <div style={{ display: 'flex', flexDirection: 'column', gap: 18 }}>
           <div style={{ fontSize: 84, lineHeight: 1.05, letterSpacing: -2 }}>

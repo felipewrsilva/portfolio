@@ -86,7 +86,6 @@ const MARGIN_BOTTOM = 48
 const CONTENT_WIDTH = PAGE_WIDTH - MARGIN_X * 2
 const BODY_SIZE = 9.2
 const BODY_LEADING = 13.6
-const SKILL_LABEL_GAP = 16
 
 const INK: [number, number, number] = [0.04, 0.07, 0.13]
 const MUTED: [number, number, number] = [0.29, 0.33, 0.4]
@@ -205,6 +204,54 @@ function run(text: string, bold = false): TextRun[] {
   return normalized ? [{ text: normalized, bold }] : []
 }
 
+const KEEP_TOGETHER = [
+  'ASP.NET Core Web API',
+  'ASP.NET Core Identity',
+  'Entity Framework Core',
+  'Azure Service Bus',
+  'Azure Blob Storage',
+  'Azure App Service',
+  'Azure Functions',
+  'Azure DevOps',
+  'Clean Architecture',
+  'Legacy modernization',
+  'ASP.NET Identity',
+  'ASP.NET Core',
+  'ASP.NET MVC',
+  '.NET Framework',
+  'GitLab CI/CD',
+  'SQL Server',
+  'REST APIs',
+  '.NET Core',
+  '.NET 8',
+  'AWS Lambda',
+  'Razor Pages',
+  'Razor views',
+  'Node.js',
+  'Next.js',
+].sort((a, b) => b.length - a.length)
+
+function bareToken(text: string) {
+  return text.replace(/^[^A-Za-z0-9.+#]+|[^A-Za-z0-9+.#]+$/g, '')
+}
+
+function phraseWordCount(
+  words: Array<TextRun & { space: boolean }>,
+  start: number,
+) {
+  const parts: string[] = []
+  for (let index = start; index < words.length && parts.length < 4; index++) {
+    if (!words[index].space) parts.push(bareToken(words[index].text))
+  }
+  const joined = parts.join(' ')
+  for (const phrase of KEEP_TOGETHER) {
+    if (joined === phrase || joined.startsWith(`${phrase} `)) {
+      return phrase.split(' ').length
+    }
+  }
+  return 1
+}
+
 function wrapRuns(runs: TextRun[], maxWidth: number, size: number, tracking = 0) {
   const words: Array<TextRun & { space: boolean }> = []
   runs.forEach((item) => {
@@ -228,16 +275,44 @@ function wrapRuns(runs: TextRun[], maxWidth: number, size: number, tracking = 0)
     width = 0
   }
 
-  words.forEach((word) => {
-    const wordWidth = measure(word.text, size, word.bold, tracking)
-    if (word.space && !line.length) return
-    if (width + wordWidth > maxWidth && line.length) {
-      flush()
-      if (word.space) return
+  let index = 0
+  while (index < words.length) {
+    const word = words[index]
+    if (word.space) {
+      if (line.length) {
+        line.push(word)
+        width += measure(word.text, size, word.bold, tracking)
+      }
+      index += 1
+      continue
     }
-    line.push(word)
-    width += wordWidth
-  })
+
+    const count = phraseWordCount(words, index)
+    const chunk: Array<TextRun & { space: boolean }> = []
+    let taken = 0
+    let cursor = index
+    while (cursor < words.length && taken < count) {
+      chunk.push(words[cursor])
+      if (!words[cursor].space) taken += 1
+      cursor += 1
+    }
+    const chunkWidth = chunk.reduce(
+      (sum, item) => sum + measure(item.text, size, item.bold, tracking),
+      0,
+    )
+    if (width + chunkWidth > maxWidth && line.length && chunkWidth <= maxWidth) {
+      flush()
+    }
+    chunk.forEach((item) => {
+      const itemWidth = measure(item.text, size, item.bold, tracking)
+      if (item.space && !line.length) return
+      if (width + itemWidth > maxWidth && line.length) flush()
+      if (item.space && !line.length) return
+      line.push(item)
+      width += itemWidth
+    })
+    index = cursor
+  }
   flush()
 
   return lines.map((parts) => {
@@ -402,6 +477,8 @@ function addLink(x: number, y: number, width: number, height: number, uri: strin
   pageLinks.push({ rect: [x, y, x + width, y + height], uri })
 }
 
+let pageNumber = 0
+
 function startPage() {
   if (pageOps.length) {
     ops.push(pageOps)
@@ -410,16 +487,27 @@ function startPage() {
   pageOps = []
   pageLinks = []
   cursorY = PAGE_HEIGHT - MARGIN_TOP
+  pageNumber += 1
+  if (pageNumber > 1) drawContinuationHeader()
 }
 
 function ensureSpace(height: number) {
   if (cursorY - height < MARGIN_BOTTOM) startPage()
 }
 
+function drawContinuationHeader() {
+  const line = [doc.header.name, doc.header.email, doc.header.phone]
+    .filter(Boolean)
+    .join('  |  ')
+  drawText(line, MARGIN_X, cursorY, 8.4, MUTED)
+  cursorY -= 10
+  drawRule(cursorY, RULE_SOFT, 0.55)
+  cursorY -= 18
+}
+
 function drawHeader(header: Doc['header']) {
   drawText(header.name, MARGIN_X, cursorY - 16, 20, INK, {
     bold: true,
-    tracking: 0.9,
   })
   cursorY -= 34
 
@@ -465,7 +553,7 @@ function drawHeader(header: Doc['header']) {
 
 function drawSectionTitle(title: string) {
   ensureSpace(36)
-  drawText(title, MARGIN_X, cursorY, 8.4, ACCENT, { bold: true, tracking: 1.5 })
+  drawText(title, MARGIN_X, cursorY, 9, ACCENT, { bold: true })
   cursorY -= 7
   drawRule(cursorY, RULE_SOFT, 0.55)
   cursorY -= 12
@@ -498,39 +586,32 @@ function drawBullet(runs: TextRun[], { size = BODY_SIZE } = {}) {
   cursorY -= 3.5
 }
 
-function skillLabelColumnWidth() {
-  let max = 0
-  Object.keys(resumeSkills).forEach((label) => {
-    max = Math.max(max, measure(label, BODY_SIZE, true))
-  })
-  return max + SKILL_LABEL_GAP
+function labelledRuns(label: string, runs: TextRun[]): TextRun[] {
+  return [{ text: `${label}: `, bold: true }, ...runs]
 }
 
 function drawLabelled(label: string, runs: TextRun[]) {
-  const size = BODY_SIZE
-  const labelWidth = skillLabelColumnWidth()
-  const lines = wrapRuns(runs, CONTENT_WIDTH - labelWidth, size)
-  lines.forEach((line, index) => {
-    ensureSpace(BODY_LEADING + 2)
-    if (index === 0) {
-      drawText(label, MARGIN_X, cursorY, size, ACCENT, { bold: true })
-    }
-    drawRuns(line, MARGIN_X + labelWidth, cursorY, size, INK)
-    cursorY -= BODY_LEADING
-  })
-  cursorY -= 4
+  drawParagraph(labelledRuns(label, runs), { gap: 4 })
+}
+
+function entryHeading(entry: Entry) {
+  return entry.period ? `${entry.heading} | ${entry.period}` : entry.heading
 }
 
 function entryHeight(entry: Entry) {
-  let height = 15
+  const heading = entryHeading(entry)
+  let height = measure(heading, 11, true) > CONTENT_WIDTH ? 30 : 15
   if (entry.role || entry.meta) height += 15
   entry.blocks.forEach((block) => {
     if (block.type === 'bullet') {
       const lines = wrapRuns(block.runs, CONTENT_WIDTH - 14, BODY_SIZE)
       height += lines.length * BODY_LEADING + 3.5
     } else if (block.type === 'labelled') {
-      const labelWidth = skillLabelColumnWidth()
-      const lines = wrapRuns(block.runs, CONTENT_WIDTH - labelWidth, BODY_SIZE)
+      const lines = wrapRuns(
+        labelledRuns(block.label, block.runs),
+        CONTENT_WIDTH,
+        BODY_SIZE,
+      )
       height += lines.length * BODY_LEADING + 4
     } else {
       const lines = wrapRuns(block.runs, CONTENT_WIDTH, BODY_SIZE)
@@ -543,19 +624,18 @@ function entryHeight(entry: Entry) {
 function drawEntry(entry: Entry) {
   ensureSpace(entryHeight(entry))
 
-  const periodText = entry.period || ''
-  const periodWidth = periodText ? measure(periodText, 9, false) : 0
-  drawText(entry.heading, MARGIN_X, cursorY, 11, INK, { bold: true })
-  if (periodText) {
-    drawText(
-      periodText,
-      MARGIN_X + CONTENT_WIDTH - periodWidth,
-      cursorY,
-      9,
-      MUTED,
-    )
+  const heading = entryHeading(entry)
+  if (measure(heading, 11, true) <= CONTENT_WIDTH) {
+    drawText(heading, MARGIN_X, cursorY, 11, INK, { bold: true })
+    cursorY -= 15
+  } else {
+    drawText(entry.heading, MARGIN_X, cursorY, 11, INK, { bold: true })
+    cursorY -= 15
+    if (entry.period) {
+      drawText(entry.period, MARGIN_X, cursorY, 9, MUTED)
+      cursorY -= 15
+    }
   }
-  cursorY -= 15
 
   const subtitle = [entry.role, entry.meta].filter(Boolean).join('  |  ')
   if (subtitle) {
@@ -612,17 +692,7 @@ const infoId = add(
 const pageIds: number[] = []
 
 ops.forEach((pageContent, index) => {
-  const total = ops.length
-  const footerY = MARGIN_BOTTOM - 20
-  const footerLeft = doc.header.website || doc.header.name
-  const pageLabel = `${index + 1} / ${total}`
-  const pageLabelWidth = measure(pageLabel, 7.6, false)
-  const footerOps = [
-    `${rgb(RULE_SOFT)} rg ${MARGIN_X} ${footerY + 12} ${CONTENT_WIDTH} 0.5 re f`,
-    `BT 0 Tc ${rgb(MUTED)} rg /F1 7.6 Tf 1 0 0 1 ${MARGIN_X} ${footerY} Tm ${pdfString(footerLeft)} Tj ET`,
-    `BT 0 Tc ${rgb(MUTED)} rg /F1 7.6 Tf 1 0 0 1 ${(MARGIN_X + CONTENT_WIDTH - pageLabelWidth).toFixed(2)} ${footerY} Tm ${pdfString(pageLabel)} Tj ET`,
-  ]
-  const stream = [...pageContent, ...footerOps].join('\n')
+  const stream = pageContent.join('\n')
   const streamBytes = Buffer.from(stream, 'latin1')
   const contentId = add(
     `<< /Length ${streamBytes.length} >>\nstream\n${stream}\nendstream`,

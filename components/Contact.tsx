@@ -54,6 +54,9 @@ export default function Contact() {
               <a href={profile.resumePdf} download className="cta-ghost">
                 Download resume
               </a>
+              <a href={profile.onePagerPdf} download className="cta-ghost">
+                Download one-pager
+              </a>
             </div>
           </Reveal>
 

@@ -11,7 +11,8 @@
     "start": "next start",
     "lint": "next lint",
     "typecheck": "tsc --noEmit",
-    "resume:pdf": "tsx scripts/generate-resume-pdf.ts"
+    "resume:pdf": "tsx scripts/generate-resume-pdf.ts",
+    "onepager:pdf": "tsx scripts/generate-one-pager-pdf.ts"
   },
   "dependencies": {
     "@vercel/analytics": "^2.0.1",
