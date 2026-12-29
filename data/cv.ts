@@ -1,6 +1,6 @@
 export const profile = {
   name: 'Felipe Silva',
-  title: 'Senior Software Engineer (.NET / Full-Stack)',
+  title: 'Senior Software Engineer',
   focus: ['Root cause', 'Automation', 'Architecture', 'AI'] as const,
   resumeFocus: 'C# | .NET | React | SQL | Azure | AWS',
   tagline:
@@ -8,7 +8,8 @@ export const profile = {
   company: 'IQVIA',
   location: 'Spain',
   siteUrl: 'https://felipewrsilva.dev',
-  seoTitle: 'Felipe Silva | Senior Software Engineer | Spain',
+  seoTitle:
+    'Felipe Silva | Senior Software Engineer | Spain',
   seoDescription:
     'Senior software engineer in Spain. I solve production problems at the root, automate routines with a clear return, and design systems sized to the need.',
   contactBrief:
@@ -23,11 +24,11 @@ export const profile = {
 }
 
 export const summary = [
-  'Senior software engineer in Spain with 10+ years building production systems. At IQVIA I own healthcare data platforms under real load. Earlier roles covered payments, enterprise security, and SaaS.',
+  'Senior Software Engineer in Spain with 10+ years building production systems. At IQVIA I own healthcare data platforms under real load. Earlier roles covered payments, enterprise security, and SaaS.',
 ]
 
 export const about = {
-  lead: 'Senior software engineer in Spain, currently at IQVIA. Ten years shipping systems people depend on, mostly in healthcare, payments, and operations.',
+  lead: 'Senior Software Engineer in Spain, currently at IQVIA. Ten years shipping systems people depend on, mostly in healthcare, payments, and operations.',
   body: 'I like work that is clear, viable, and a little more elegant than it needs to be. I use AI in the daily craft, and I keep specializing so the next hard problem meets a sharper engineer.',
 } as const
 
@@ -96,7 +97,7 @@ export type ExperienceRole = {
 export const experience: ExperienceRole[] = [
   {
     company: 'IQVIA',
-    role: 'Senior Software Engineer',
+    role: profile.title,
     period: 'November 2019 - Present',
     industry: 'Healthcare technology',
     audience: 'Pharmaceutical and healthcare data customers',
@@ -179,7 +180,7 @@ export const experience: ExperienceRole[] = [
 
 export const education = [
   {
-    institution: 'University of Sao Paulo (USP)',
+    institution: 'University of Sao Paulo, USP',
     degree: "Bachelor's degree in Information Systems",
     period: 'January 2019 - December 2022',
   },
@@ -187,7 +188,7 @@ export const education = [
 
 export const certifications = [
   {
-    name: 'EF SET English Certificate (C2 Proficient)',
+    name: 'EF SET English Certificate, C2 Proficient',
     issuer: 'EF SET',
     date: 'December 2025',
   },

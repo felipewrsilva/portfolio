@@ -80,12 +80,12 @@ const {
 
 const PAGE_WIDTH = 612
 const PAGE_HEIGHT = 792
-const MARGIN_X = 58
-const MARGIN_TOP = 46
-const MARGIN_BOTTOM = 48
+const MARGIN_X = 54
+const MARGIN_TOP = 44
+const MARGIN_BOTTOM = 42
 const CONTENT_WIDTH = PAGE_WIDTH - MARGIN_X * 2
-const BODY_SIZE = 9.2
-const BODY_LEADING = 13.6
+const BODY_SIZE = 9.4
+const BODY_LEADING = 14.2
 
 const INK: [number, number, number] = [0.04, 0.07, 0.13]
 const MUTED: [number, number, number] = [0.29, 0.33, 0.4]
@@ -417,6 +417,15 @@ const links: Array<Array<{ rect: number[]; uri: string }>> = []
 let pageOps: string[] = []
 let pageLinks: Array<{ rect: number[]; uri: string }> = []
 let cursorY = 0
+let gapBoostByPage: number[] = []
+let gapSlotsByPage: number[] = []
+let pageEndByPage: number[] = []
+
+function noteGap() {
+  gapSlotsByPage[pageNumber] = (gapSlotsByPage[pageNumber] || 0) + 1
+  const boost = gapBoostByPage[pageNumber] || 0
+  if (boost) cursorY -= boost
+}
 
 function rgb(color: number[]) {
   return color.map((value) => value.toFixed(3)).join(' ')
@@ -478,9 +487,15 @@ function addLink(x: number, y: number, width: number, height: number, uri: strin
 }
 
 let pageNumber = 0
+let currentSection = ''
+
+function leading() {
+  return pageNumber > 1 ? 16.6 : BODY_LEADING
+}
 
 function startPage() {
   if (pageOps.length) {
+    pageEndByPage[pageNumber] = cursorY
     ops.push(pageOps)
     links.push(pageLinks)
   }
@@ -488,7 +503,10 @@ function startPage() {
   pageLinks = []
   cursorY = PAGE_HEIGHT - MARGIN_TOP
   pageNumber += 1
-  if (pageNumber > 1) drawContinuationHeader()
+  if (pageNumber > 1) {
+    drawContinuationHeader()
+    if (currentSection) drawSectionTitle(currentSection, true)
+  }
 }
 
 function ensureSpace(height: number) {
@@ -498,65 +516,85 @@ function ensureSpace(height: number) {
 function drawContinuationHeader() {
   const line = [doc.header.name, doc.header.email, doc.header.phone]
     .filter(Boolean)
-    .join('  |  ')
-  drawText(line, MARGIN_X, cursorY, 8.4, MUTED)
-  cursorY -= 10
+    .join('   |   ')
+  drawText(line, MARGIN_X, cursorY, 8.6, MUTED)
+  cursorY -= 12
   drawRule(cursorY, RULE_SOFT, 0.55)
-  cursorY -= 18
+  cursorY -= 22
+}
+
+type ContactItem = { text: string; uri?: string }
+
+function drawContactRow(items: ContactItem[], size: number) {
+  const sep = '   |   '
+  let x = MARGIN_X
+  items.forEach((item, index) => {
+    if (index > 0) {
+      const sepWidth = measure(sep, size, false)
+      const width = measure(item.text, size, false)
+      if (x + sepWidth + width > MARGIN_X + CONTENT_WIDTH) {
+        cursorY -= 13
+        x = MARGIN_X
+      } else {
+        drawText(sep, x, cursorY, size, MUTED)
+        x += sepWidth
+      }
+    }
+    const width = measure(item.text, size, false)
+    drawText(item.text, x, cursorY, size, item.uri ? ACCENT : MUTED)
+    if (item.uri) addLink(x, cursorY - 2, width, 11, item.uri)
+    x += width
+  })
 }
 
 function drawHeader(header: Doc['header']) {
-  drawText(header.name, MARGIN_X, cursorY - 16, 20, INK, {
+  drawText(header.name, MARGIN_X, cursorY - 18, 22, INK, {
     bold: true,
   })
-  cursorY -= 34
+  cursorY -= 38
 
   drawText(header.title, MARGIN_X, cursorY, 11.5, ACCENT, { bold: true })
   cursorY -= 16
 
   if (header.focus) {
-    drawText(header.focus, MARGIN_X, cursorY, 9.4, MUTED)
+    drawText(header.focus, MARGIN_X, cursorY, 9.2, MUTED)
     cursorY -= 16
   }
 
-  const contactItems = [
-    { text: header.location },
-    { text: header.phone, uri: `tel:${header.phone.replace(/[^\d+]/g, '')}` },
-    { text: header.email, uri: `mailto:${header.email}` },
-    { text: header.linkedin, uri: `https://${header.linkedin}` },
-    { text: header.github, uri: `https://${header.github}` },
-    { text: header.website, uri: `https://${header.website}` },
-  ].filter((item) => item.text)
+  const contactRows: ContactItem[][] = [
+    [
+      { text: header.location },
+      { text: header.phone, uri: `tel:${header.phone.replace(/[^\d+]/g, '')}` },
+      { text: header.email, uri: `mailto:${header.email}` },
+    ],
+    [
+      { text: header.linkedin, uri: `https://${header.linkedin}` },
+      { text: header.github, uri: `https://${header.github}` },
+      { text: header.website, uri: `https://${header.website}` },
+    ],
+  ]
 
-  const sep = '  |  '
-  const size = 8.6
-  let x = MARGIN_X
-  contactItems.forEach((item, index) => {
-    if (index > 0) {
-      drawText(sep, x, cursorY, size, MUTED)
-      x += measure(sep, size, false)
-    }
-    const width = measure(item.text, size, false)
-    if (x + width > MARGIN_X + CONTENT_WIDTH && x > MARGIN_X) {
-      cursorY -= 12
-      x = MARGIN_X
-    }
-    drawText(item.text, x, cursorY, size, item.uri ? ACCENT : MUTED)
-    if (item.uri) addLink(x, cursorY - 2, width, 11, item.uri)
-    x += width
+  contactRows.forEach((row, index) => {
+    const items = row.filter((item) => item.text)
+    if (!items.length) return
+    drawContactRow(items, 8.5)
+    cursorY -= index === contactRows.length - 1 ? 14 : 13
   })
 
-  cursorY -= 14
-  drawRule(cursorY, RULE_STRONG, 1)
+  drawRule(cursorY, RULE_STRONG, 1.1)
   cursorY -= 22
 }
 
-function drawSectionTitle(title: string) {
-  ensureSpace(36)
-  drawText(title, MARGIN_X, cursorY, 9, ACCENT, { bold: true })
-  cursorY -= 7
-  drawRule(cursorY, RULE_SOFT, 0.55)
-  cursorY -= 12
+function drawSectionTitle(title: string, continued = false) {
+  if (!continued) {
+    if (pageNumber > 1) cursorY -= 8
+    ensureSpace(46)
+  }
+  currentSection = title
+  drawText(title, MARGIN_X, cursorY, 9.2, ACCENT, { bold: true })
+  cursorY -= 8
+  drawRule(cursorY, RULE_SOFT, 0.6)
+  cursorY -= pageNumber > 1 ? 18 : 14
 }
 
 function drawParagraph(
@@ -565,25 +603,25 @@ function drawParagraph(
 ) {
   const lines = wrapRuns(runs, CONTENT_WIDTH - indent, size)
   lines.forEach((line) => {
-    ensureSpace(BODY_LEADING + 2)
+    ensureSpace(leading() + 2)
     drawRuns(line, MARGIN_X + indent, cursorY, size, color)
-    cursorY -= BODY_LEADING
+    cursorY -= leading()
   })
-  cursorY -= gap
+  cursorY -= pageNumber > 1 ? gap + 4 : gap
 }
 
 function drawBullet(runs: TextRun[], { size = BODY_SIZE } = {}) {
   const indent = 14
   const lines = wrapRuns(runs, CONTENT_WIDTH - indent, size)
   lines.forEach((line, index) => {
-    ensureSpace(BODY_LEADING + 2)
+    ensureSpace(leading() + 2)
     if (index === 0) {
       drawText('-', MARGIN_X + 1, cursorY, size, ACCENT)
     }
     drawRuns(line, MARGIN_X + indent, cursorY, size, INK)
-    cursorY -= BODY_LEADING
+    cursorY -= leading()
   })
-  cursorY -= 3.5
+  cursorY -= pageNumber > 1 ? 6 : 3.5
 }
 
 function labelledRuns(label: string, runs: TextRun[]): TextRun[] {
@@ -594,53 +632,61 @@ function drawLabelled(label: string, runs: TextRun[]) {
   drawParagraph(labelledRuns(label, runs), { gap: 4 })
 }
 
-function entryHeading(entry: Entry) {
-  return entry.period ? `${entry.heading} | ${entry.period}` : entry.heading
+function headingFitsWithPeriod(entry: Entry) {
+  if (!entry.period) return true
+  const companyWidth = measure(entry.heading, 11, true)
+  const periodWidth = measure(entry.period, 9, false)
+  return companyWidth + 18 + periodWidth <= CONTENT_WIDTH
 }
 
 function entryHeight(entry: Entry) {
-  const heading = entryHeading(entry)
-  let height = measure(heading, 11, true) > CONTENT_WIDTH ? 30 : 15
-  if (entry.role || entry.meta) height += 15
+  let height = headingFitsWithPeriod(entry) ? 16 : 31
+  if (entry.role || entry.meta) height += 16
   entry.blocks.forEach((block) => {
     if (block.type === 'bullet') {
       const lines = wrapRuns(block.runs, CONTENT_WIDTH - 14, BODY_SIZE)
-      height += lines.length * BODY_LEADING + 3.5
+      height += lines.length * leading() + (pageNumber > 1 ? 6 : 3.5)
     } else if (block.type === 'labelled') {
       const lines = wrapRuns(
         labelledRuns(block.label, block.runs),
         CONTENT_WIDTH,
         BODY_SIZE,
       )
-      height += lines.length * BODY_LEADING + 4
+      height += lines.length * leading() + 4
     } else {
       const lines = wrapRuns(block.runs, CONTENT_WIDTH, BODY_SIZE)
-      height += lines.length * BODY_LEADING + 6
+      height += lines.length * leading() + 6
     }
   })
-  return height + 6
+  return height + 10
 }
 
 function drawEntry(entry: Entry) {
   ensureSpace(entryHeight(entry))
 
-  const heading = entryHeading(entry)
-  if (measure(heading, 11, true) <= CONTENT_WIDTH) {
-    drawText(heading, MARGIN_X, cursorY, 11, INK, { bold: true })
-    cursorY -= 15
+  drawText(entry.heading, MARGIN_X, cursorY, 11, INK, { bold: true })
+  if (entry.period && headingFitsWithPeriod(entry)) {
+    const periodWidth = measure(entry.period, 9, false)
+    drawText(
+      entry.period,
+      MARGIN_X + CONTENT_WIDTH - periodWidth,
+      cursorY,
+      9,
+      MUTED,
+    )
+    cursorY -= 16
   } else {
-    drawText(entry.heading, MARGIN_X, cursorY, 11, INK, { bold: true })
-    cursorY -= 15
+    cursorY -= 16
     if (entry.period) {
       drawText(entry.period, MARGIN_X, cursorY, 9, MUTED)
       cursorY -= 15
     }
   }
 
-  const subtitle = [entry.role, entry.meta].filter(Boolean).join('  |  ')
+  const subtitle = [entry.role, entry.meta].filter(Boolean).join('   |   ')
   if (subtitle) {
     drawText(subtitle, MARGIN_X, cursorY, 9.2, ACCENT)
-    cursorY -= 15
+    cursorY -= 16
   }
 
   entry.blocks.forEach((block) => {
@@ -649,27 +695,76 @@ function drawEntry(entry: Entry) {
     else drawParagraph(block.runs, { gap: 6 })
   })
 
-  cursorY -= 4
+  cursorY -= pageNumber > 1 ? 16 : 8
+  noteGap()
 }
 
 const doc = buildDoc()
 
-startPage()
-drawHeader(doc.header)
+function resetLayout() {
+  ops.length = 0
+  links.length = 0
+  pageOps = []
+  pageLinks = []
+  pageNumber = 0
+  currentSection = ''
+  cursorY = 0
+  gapSlotsByPage = []
+  pageEndByPage = []
+}
 
-doc.sections.forEach((section) => {
-  drawSectionTitle(section.title)
-  section.blocks.forEach((block) => {
-    if (block.type === 'bullet') drawBullet(block.runs)
-    else if (block.type === 'labelled') drawLabelled(block.label, block.runs)
-    else drawParagraph(block.runs)
+function renderDocument(boostByPage: number[]) {
+  resetLayout()
+  gapBoostByPage = boostByPage
+  startPage()
+  drawHeader(doc.header)
+
+  doc.sections.forEach((section) => {
+    drawSectionTitle(section.title)
+    section.blocks.forEach((block) => {
+      if (block.type === 'bullet') drawBullet(block.runs)
+      else if (block.type === 'labelled') drawLabelled(block.label, block.runs)
+      else drawParagraph(block.runs)
+    })
+    section.entries.forEach((entry, index) => {
+      if (
+        section.title === 'PROFESSIONAL EXPERIENCE' &&
+        index === 2 &&
+        pageNumber === 1
+      ) {
+        startPage()
+      }
+      drawEntry(entry)
+    })
+    currentSection = ''
+    cursorY -= 6
+    noteGap()
   })
-  section.entries.forEach((entry) => drawEntry(entry))
-  cursorY -= 4
+
+  pageEndByPage[pageNumber] = cursorY
+  ops.push(pageOps)
+  links.push(pageLinks)
+}
+
+renderDocument([])
+
+const boostByPage: number[] = []
+pageEndByPage.forEach((endY, page) => {
+  if (!page) return
+  const leftover = endY - MARGIN_BOTTOM
+  const slots = gapSlotsByPage[page] || 0
+  if (leftover < 90 || slots < 2) {
+    boostByPage[page] = 0
+    return
+  }
+  boostByPage[page] = Math.min(20, leftover / slots)
 })
 
-ops.push(pageOps)
-links.push(pageLinks)
+if (boostByPage.some((value) => value > 0)) {
+  const firstPassPages = ops.length
+  renderDocument(boostByPage)
+  if (ops.length !== firstPassPages) renderDocument([])
+}
 
 const objects: string[] = []
 const add = (content: string) => {
