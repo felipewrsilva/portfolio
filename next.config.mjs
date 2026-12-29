@@ -46,6 +46,16 @@ const nextConfig = {
         destination: 'https://felipewrsilva.dev/:path*',
         permanent: true,
       },
+      {
+        source: '/one-pager',
+        destination: '/',
+        permanent: true,
+      },
+      {
+        source: '/felipe-silva-one-pager.pdf',
+        destination: '/',
+        permanent: true,
+      },
     ]
   },
 }

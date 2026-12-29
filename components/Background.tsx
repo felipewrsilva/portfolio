@@ -9,7 +9,7 @@ export default function Background() {
       <div className="content-width">
         <Reveal>
           <p className="section-label">Background</p>
-          <h2 className="section-title mt-3">Education, certifications & languages</h2>
+          <h2 className="section-title mt-3">Background</h2>
         </Reveal>
 
         <ul className="mt-10 space-y-10">

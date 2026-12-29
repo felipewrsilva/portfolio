@@ -12,10 +12,10 @@ endobj
 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
 endobj
 5 0 obj
-<< /Title (FELIPE SILVA - Senior Software Engineer \(.NET / Full-Stack\)) /Author (FELIPE SILVA) /Subject (C# | .NET 8 | ASP.NET Core | React | Azure | SQL Server | PostgreSQL | Kubernetes) /Creator (data/cv.ts) /Producer (portfolio resume builder) >>
+<< /Title (FELIPE SILVA - Senior Software Engineer \(.NET / Full-Stack\)) /Author (FELIPE SILVA) /Subject (C# | .NET | React | SQL | Azure | AWS) /Creator (data/cv.ts) /Producer (portfolio resume builder) >>
 endobj
 6 0 obj
-<< /Length 7421 >>
+<< /Length 6657 >>
 stream
 BT 0.040 0.070 0.130 rg 0 Tc
 /F2 20 Tf
@@ -30,7 +30,7 @@ ET
 BT 0.290 0.330 0.400 rg 0 Tc
 /F1 9.4 Tf
 1 0 0 1 58.00 696.00 Tm
-(C# | .NET 8 | ASP.NET Core | React | Azure | SQL Server | PostgreSQL | Kubernetes) Tj
+(C# | .NET | React | SQL | Azure | AWS) Tj
 ET
 BT 0.290 0.330 0.400 rg 0 Tc
 /F1 8.6 Tf
@@ -97,234 +97,229 @@ ET
 BT 0.040 0.070 0.130 rg 0 Tc
 /F1 9.2 Tf
 1 0 0 1 58.00 613.00 Tm
-(Senior .NET and full-stack engineer in Spain with 10+ years in C# and REST APIs. SQL Server at Fidelis and IQVIA. At) Tj
+(Senior software engineer in Spain with 10+ years building production systems. At IQVIA I own healthcare data platforms) Tj
 ET
 BT 0.040 0.070 0.130 rg 0 Tc
 /F1 9.2 Tf
 1 0 0 1 58.00 599.40 Tm
-(IQVIA I ship .NET 8 APIs, microservices, and React UIs with ASP.NET Core, AWS, Azure, MongoDB, RabbitMQ,) Tj
-ET
-BT 0.040 0.070 0.130 rg 0 Tc
-/F1 9.2 Tf
-1 0 0 1 58.00 585.80 Tm
-(Wolverine, PostgreSQL, and Kubernetes. Earlier roles used Kafka, Azure Service Bus, MassTransit, Redis, and MySQL.) Tj
-ET
-BT 0.040 0.070 0.130 rg 0 Tc
-/F1 9.2 Tf
-1 0 0 1 58.00 572.20 Tm
-(Delivery includes CI/CD, NUnit, xUnit, Playwright at IQVIA, DDD, and legacy modernization.) Tj
+(under real load. Earlier roles covered payments, enterprise security, and SaaS.) Tj
 ET
 BT 0.170 0.290 0.210 rg 0 Tc
 /F2 9 Tf
-1 0 0 1 58.00 546.60 Tm
+1 0 0 1 58.00 573.80 Tm
 (TECHNICAL SKILLS) Tj
 ET
-0.780 0.800 0.830 rg 58 539.05 496 0.55 re f
+0.780 0.800 0.830 rg 58 566.25 496 0.55 re f
 BT 0.040 0.070 0.130 rg 0 Tc
 /F2 9.2 Tf
-1 0 0 1 58.00 527.60 Tm
+1 0 0 1 58.00 554.80 Tm
 (Languages: ) Tj
 /F1 9.2 Tf
-1 0 0 1 112.19 527.60 Tm
-(C#, SQL, T-SQL, TypeScript, JavaScript, Go) Tj
+1 0 0 1 112.19 554.80 Tm
+(C#, TypeScript, SQL) Tj
 ET
 BT 0.040 0.070 0.130 rg 0 Tc
 /F2 9.2 Tf
-1 0 0 1 58.00 510.00 Tm
+1 0 0 1 58.00 537.20 Tm
 (Backend: ) Tj
 /F1 9.2 Tf
-1 0 0 1 101.97 510.00 Tm
-(.NET, .NET Core, .NET 8, ASP.NET Core, ASP.NET Core Web API, Web API, REST APIs,) Tj
-ET
-BT 0.040 0.070 0.130 rg 0 Tc
-/F1 9.2 Tf
-1 0 0 1 58.00 496.40 Tm
-(Entity Framework Core, EF Core, ASP.NET Core Identity, ASP.NET Identity, DDD, CQRS, Clean Architecture,) Tj
-ET
-BT 0.040 0.070 0.130 rg 0 Tc
-/F1 9.2 Tf
-1 0 0 1 58.00 482.80 Tm
-(Microservices, Docker, Node.js) Tj
+1 0 0 1 101.97 537.20 Tm
+(.NET, ASP.NET Core, REST APIs) Tj
 ET
 BT 0.040 0.070 0.130 rg 0 Tc
 /F2 9.2 Tf
-1 0 0 1 58.00 465.20 Tm
+1 0 0 1 58.00 519.60 Tm
 (Frontend: ) Tj
 /F1 9.2 Tf
-1 0 0 1 103.48 465.20 Tm
-(React, Next.js, Angular, TypeScript, Razor Pages, jQuery) Tj
+1 0 0 1 103.48 519.60 Tm
+(React) Tj
 ET
 BT 0.040 0.070 0.130 rg 0 Tc
 /F2 9.2 Tf
-1 0 0 1 58.00 447.60 Tm
-(Cloud & data: ) Tj
+1 0 0 1 58.00 502.00 Tm
+(Cloud and data: ) Tj
 /F1 9.2 Tf
-1 0 0 1 120.36 447.60 Tm
-(SQL Server, PostgreSQL, MySQL, Azure, Azure SQL, AWS, MongoDB, Redis, RabbitMQ,) Tj
-ET
-BT 0.040 0.070 0.130 rg 0 Tc
-/F1 9.2 Tf
-1 0 0 1 58.00 434.00 Tm
-(Azure Service Bus, MassTransit, Wolverine, Kafka, Kubernetes) Tj
+1 0 0 1 130.07 502.00 Tm
+(SQL Server, PostgreSQL, Azure, AWS) Tj
 ET
 BT 0.040 0.070 0.130 rg 0 Tc
 /F2 9.2 Tf
-1 0 0 1 58.00 416.40 Tm
+1 0 0 1 58.00 484.40 Tm
 (Delivery: ) Tj
 /F1 9.2 Tf
-1 0 0 1 99.42 416.40 Tm
-(GitLab CI/CD, Azure DevOps, NUnit, xUnit, Playwright, Code review, Mentoring, Legacy modernization,) Tj
-ET
-BT 0.040 0.070 0.130 rg 0 Tc
-/F1 9.2 Tf
-1 0 0 1 58.00 402.80 Tm
-(AI-assisted development) Tj
+1 0 0 1 99.42 484.40 Tm
+(Docker, Kubernetes, CI/CD, AI-assisted development) Tj
 ET
 BT 0.170 0.290 0.210 rg 0 Tc
 /F2 9 Tf
-1 0 0 1 58.00 381.20 Tm
+1 0 0 1 58.00 462.80 Tm
 (PROFESSIONAL EXPERIENCE) Tj
 ET
-0.780 0.800 0.830 rg 58 373.65 496 0.55 re f
+0.780 0.800 0.830 rg 58 455.25 496 0.55 re f
 BT 0.040 0.070 0.130 rg 0 Tc
 /F2 11 Tf
-1 0 0 1 58.00 362.20 Tm
+1 0 0 1 58.00 443.80 Tm
 (IQVIA | November 2019 - Present) Tj
 ET
 BT 0.170 0.290 0.210 rg 0 Tc
 /F1 9.2 Tf
-1 0 0 1 58.00 347.20 Tm
+1 0 0 1 58.00 428.80 Tm
 (Senior Software Engineer  |  Healthcare technology) Tj
 ET
 BT 0.170 0.290 0.210 rg 0 Tc
 /F1 9.2 Tf
-1 0 0 1 59.00 332.20 Tm
+1 0 0 1 59.00 413.80 Tm
 (-) Tj
 ET
 BT 0.040 0.070 0.130 rg 0 Tc
 /F1 9.2 Tf
-1 0 0 1 72.00 332.20 Tm
-(Cut largest-file runtime from 3+ hours or failure to under 20 minutes on a C#, .NET, Entity Framework Core, and) Tj
-ET
-BT 0.040 0.070 0.130 rg 0 Tc
-/F1 9.2 Tf
-1 0 0 1 72.00 318.60 Tm
-(SQL Server ingestion path under deadlock and timeout pressure.) Tj
+1 0 0 1 72.00 413.80 Tm
+(Cut largest-file runtime from 3+ hours or failure to under 20 minutes on a high-volume ingestion path.) Tj
 ET
 BT 0.170 0.290 0.210 rg 0 Tc
 /F1 9.2 Tf
-1 0 0 1 59.00 301.50 Tm
+1 0 0 1 59.00 396.70 Tm
 (-) Tj
 ET
 BT 0.040 0.070 0.130 rg 0 Tc
 /F1 9.2 Tf
-1 0 0 1 72.00 301.50 Tm
-(Built ASP.NET Core Web API services and React and Next.js operator UIs with TypeScript for the last 5 years.) Tj
-ET
-BT 0.040 0.070 0.130 rg 0 Tc
-/F1 9.2 Tf
-1 0 0 1 72.00 287.90 Tm
-(Modernized older operator screens and improved UI flow and performance. Also shipped Razor Pages tooling with) Tj
-ET
-BT 0.040 0.070 0.130 rg 0 Tc
-/F1 9.2 Tf
-1 0 0 1 72.00 274.30 Tm
-(Identity, CQRS, jQuery, and AdminLTE, and maintained Angular screens.) Tj
+1 0 0 1 72.00 396.70 Tm
+(Built and maintained APIs and operator UIs, and improved older screens.) Tj
 ET
 BT 0.170 0.290 0.210 rg 0 Tc
 /F1 9.2 Tf
-1 0 0 1 59.00 257.20 Tm
+1 0 0 1 59.00 379.60 Tm
 (-) Tj
 ET
 BT 0.040 0.070 0.130 rg 0 Tc
 /F1 9.2 Tf
-1 0 0 1 72.00 257.20 Tm
-(Worked on microservices and distributed APIs, and took part in designing and splitting those services. Ship .NET 8) Tj
-ET
-BT 0.040 0.070 0.130 rg 0 Tc
-/F1 9.2 Tf
-1 0 0 1 72.00 243.60 Tm
-(APIs with PostgreSQL, MySQL, Redis, Kubernetes, and Wolverine.) Tj
+1 0 0 1 72.00 379.60 Tm
+(Took part in designing and splitting microservices and distributed APIs.) Tj
 ET
 BT 0.170 0.290 0.210 rg 0 Tc
 /F1 9.2 Tf
-1 0 0 1 59.00 226.50 Tm
+1 0 0 1 59.00 362.50 Tm
 (-) Tj
 ET
 BT 0.040 0.070 0.130 rg 0 Tc
 /F1 9.2 Tf
-1 0 0 1 72.00 226.50 Tm
-(Used AWS Lambda, SQS, SNS, S3, ECS, Fargate, EC2, API Gateway, CloudWatch, and RDS with the .NET) Tj
-ET
-BT 0.040 0.070 0.130 rg 0 Tc
-/F1 9.2 Tf
-1 0 0 1 72.00 212.90 Tm
-(platform.) Tj
+1 0 0 1 72.00 362.50 Tm
+(Shipped a live extract path that replaced a manual production routine. Cut routine support time by 75%.) Tj
 ET
 BT 0.170 0.290 0.210 rg 0 Tc
 /F1 9.2 Tf
-1 0 0 1 59.00 195.80 Tm
+1 0 0 1 59.00 345.40 Tm
 (-) Tj
 ET
 BT 0.040 0.070 0.130 rg 0 Tc
 /F1 9.2 Tf
-1 0 0 1 72.00 195.80 Tm
-(Used MongoDB in production for the last 5 years: collection modeling, indexes, and query performance.) Tj
+1 0 0 1 72.00 345.40 Tm
+(Mentored peers on production RCA and delivery standards.) Tj
+ET
+BT 0.040 0.070 0.130 rg 0 Tc
+/F2 11 Tf
+1 0 0 1 58.00 324.30 Tm
+(Fidelis Security | April 2018 - October 2019) Tj
 ET
 BT 0.170 0.290 0.210 rg 0 Tc
 /F1 9.2 Tf
-1 0 0 1 59.00 178.70 Tm
-(-) Tj
-ET
-BT 0.040 0.070 0.130 rg 0 Tc
-/F1 9.2 Tf
-1 0 0 1 72.00 178.70 Tm
-(Used RabbitMQ and event-driven flows with retries and dead-letter queues.) Tj
+1 0 0 1 58.00 309.30 Tm
+(Software Engineer  |  Enterprise security) Tj
 ET
 BT 0.170 0.290 0.210 rg 0 Tc
 /F1 9.2 Tf
-1 0 0 1 59.00 161.60 Tm
+1 0 0 1 59.00 294.30 Tm
 (-) Tj
 ET
 BT 0.040 0.070 0.130 rg 0 Tc
 /F1 9.2 Tf
-1 0 0 1 72.00 161.60 Tm
-(Shipped a live extract path in Go, Azure Functions, Blob Storage, and Databricks that replaced SSIS and a manual) Tj
-ET
-BT 0.040 0.070 0.130 rg 0 Tc
-/F1 9.2 Tf
-1 0 0 1 72.00 148.00 Tm
-(CSV path. Cut routine production support time by 75%.) Tj
+1 0 0 1 72.00 294.30 Tm
+(Led the backend OS migration so the product ran in customer environments that previously blocked upgrades.) Tj
 ET
 BT 0.170 0.290 0.210 rg 0 Tc
 /F1 9.2 Tf
-1 0 0 1 59.00 130.90 Tm
+1 0 0 1 59.00 277.20 Tm
 (-) Tj
 ET
 BT 0.040 0.070 0.130 rg 0 Tc
 /F1 9.2 Tf
-1 0 0 1 72.00 130.90 Tm
-(Ran GitLab CI/CD and Azure DevOps, with NUnit and xUnit tests, DDD, and legacy modernization. Later IQVIA work) Tj
-ET
-BT 0.040 0.070 0.130 rg 0 Tc
-/F1 9.2 Tf
-1 0 0 1 72.00 117.30 Tm
-(also used Playwright.) Tj
+1 0 0 1 72.00 277.20 Tm
+(Built partner APIs and moved async work behind clearer service boundaries, cutting recurring integration defects.) Tj
 ET
 BT 0.170 0.290 0.210 rg 0 Tc
 /F1 9.2 Tf
-1 0 0 1 59.00 100.20 Tm
+1 0 0 1 59.00 260.10 Tm
 (-) Tj
 ET
 BT 0.040 0.070 0.130 rg 0 Tc
 /F1 9.2 Tf
-1 0 0 1 72.00 100.20 Tm
-(Mentored peers on production RCA and delivery standards while owning live ingestion and extract paths under) Tj
+1 0 0 1 72.00 260.10 Tm
+(Implemented or integrated MFA and applied secure development practices.) Tj
+ET
+BT 0.040 0.070 0.130 rg 0 Tc
+/F2 11 Tf
+1 0 0 1 58.00 239.00 Tm
+(Afya | May 2017 - March 2018) Tj
+ET
+BT 0.170 0.290 0.210 rg 0 Tc
+/F1 9.2 Tf
+1 0 0 1 58.00 224.00 Tm
+(Software Engineer  |  Healthcare education) Tj
+ET
+BT 0.170 0.290 0.210 rg 0 Tc
+/F1 9.2 Tf
+1 0 0 1 59.00 209.00 Tm
+(-) Tj
 ET
 BT 0.040 0.070 0.130 rg 0 Tc
 /F1 9.2 Tf
-1 0 0 1 72.00 86.60 Tm
-(volume.) Tj
+1 0 0 1 72.00 209.00 Tm
+(Owned checkout and post-purchase revenue, including payments, contracts, and production support.) Tj
+ET
+BT 0.170 0.290 0.210 rg 0 Tc
+/F1 9.2 Tf
+1 0 0 1 59.00 191.90 Tm
+(-) Tj
+ET
+BT 0.040 0.070 0.130 rg 0 Tc
+/F1 9.2 Tf
+1 0 0 1 72.00 191.90 Tm
+(Led unified and bundle commerce so mixed one-shot and recurring orders stayed consistent across payment and) Tj
+ET
+BT 0.040 0.070 0.130 rg 0 Tc
+/F1 9.2 Tf
+1 0 0 1 72.00 178.30 Tm
+(finance systems.) Tj
+ET
+BT 0.170 0.290 0.210 rg 0 Tc
+/F1 9.2 Tf
+1 0 0 1 59.00 161.20 Tm
+(-) Tj
+ET
+BT 0.040 0.070 0.130 rg 0 Tc
+/F1 9.2 Tf
+1 0 0 1 72.00 161.20 Tm
+(Operated high-volume order and installment sync, with retry and requeue under burst traffic.) Tj
+ET
+BT 0.170 0.290 0.210 rg 0 Tc
+/F1 9.2 Tf
+1 0 0 1 59.00 144.10 Tm
+(-) Tj
+ET
+BT 0.040 0.070 0.130 rg 0 Tc
+/F1 9.2 Tf
+1 0 0 1 72.00 144.10 Tm
+(Cut coupon sync failure peaks and kept the recurring-payment backlog at zero.) Tj
+ET
+BT 0.170 0.290 0.210 rg 0 Tc
+/F1 9.2 Tf
+1 0 0 1 59.00 127.00 Tm
+(-) Tj
+ET
+BT 0.040 0.070 0.130 rg 0 Tc
+/F1 9.2 Tf
+1 0 0 1 72.00 127.00 Tm
+(Raised conversions by 12% and checkout throughput by more than 80% after a zero-downtime cutover.) Tj
 ET
 endstream
 endobj
@@ -332,7 +327,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 6 0 R /Annots [<< /Type /Annot /Subtype /Link /Rect [91.79 678.00 158.97 689.00] /Border [0 0 0] /A << /S /URI /URI (tel:+34657990070) >> >> << /Type /Annot /Subtype /Link /Rect [170.77 678.00 270.31 689.00] /Border [0 0 0] /A << /S /URI /URI (mailto:contact@felipewrsilva.dev) >> >> << /Type /Annot /Subtype /Link /Rect [282.11 678.00 388.20 689.00] /Border [0 0 0] /A << /S /URI /URI (https://linkedin.com/in/felipewrsilva) >> >> << /Type /Annot /Subtype /Link /Rect [400.00 678.00 491.28 689.00] /Border [0 0 0] /A << /S /URI /URI (https://github.com/felipewrsilva) >> >> << /Type /Annot /Subtype /Link /Rect [58.00 666.00 121.08 677.00] /Border [0 0 0] /A << /S /URI /URI (https://felipewrsilva.dev) >> >>] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> >>
 endobj
 8 0 obj
-<< /Length 6435 >>
+<< /Length 2188 >>
 stream
 BT 0.290 0.330 0.400 rg 0 Tc
 /F1 8.4 Tf
@@ -343,12 +338,12 @@ ET
 BT 0.040 0.070 0.130 rg 0 Tc
 /F2 11 Tf
 1 0 0 1 58.00 718.00 Tm
-(Fidelis Security | April 2018 - October 2019) Tj
+(Levilo | February 2016 - April 2017) Tj
 ET
 BT 0.170 0.290 0.210 rg 0 Tc
 /F1 9.2 Tf
 1 0 0 1 58.00 703.00 Tm
-(Senior Software Engineer  |  Enterprise security) Tj
+(Junior Software Engineer  |  SaaS) Tj
 ET
 BT 0.170 0.290 0.210 rg 0 Tc
 /F1 9.2 Tf
@@ -358,7 +353,7 @@ ET
 BT 0.040 0.070 0.130 rg 0 Tc
 /F1 9.2 Tf
 1 0 0 1 72.00 688.00 Tm
-(Led the backend OS migration so the product ran in customer environments that previously blocked upgrades.) Tj
+(Kept the original desktop product and re-architected it as SaaS. Monthly churn fell from 18% to 3%.) Tj
 ET
 BT 0.170 0.290 0.210 rg 0 Tc
 /F1 9.2 Tf
@@ -368,229 +363,64 @@ ET
 BT 0.040 0.070 0.130 rg 0 Tc
 /F1 9.2 Tf
 1 0 0 1 72.00 670.90 Tm
-(Built partner REST APIs in C#, .NET, ASP.NET, and SQL Server, and moved async work to AWS Lambda, SNS, and) Tj
-ET
-BT 0.040 0.070 0.130 rg 0 Tc
-/F1 9.2 Tf
-1 0 0 1 72.00 657.30 Tm
-(SQS service boundaries, cutting recurring integration defects.) Tj
-ET
-BT 0.170 0.290 0.210 rg 0 Tc
-/F1 9.2 Tf
-1 0 0 1 59.00 640.20 Tm
-(-) Tj
-ET
-BT 0.040 0.070 0.130 rg 0 Tc
-/F1 9.2 Tf
-1 0 0 1 72.00 640.20 Tm
-(Implemented or integrated MFA. Applied OWASP security practices, DDD, NUnit, xUnit, and legacy modernization.) Tj
+(Operated cloud infrastructure for 5,000+ client operations.) Tj
 ET
 BT 0.040 0.070 0.130 rg 0 Tc
 /F2 11 Tf
-1 0 0 1 58.00 619.10 Tm
-(Afya | May 2017 - March 2018) Tj
-ET
-BT 0.170 0.290 0.210 rg 0 Tc
-/F1 9.2 Tf
-1 0 0 1 58.00 604.10 Tm
-(Senior Software Engineer  |  Healthcare education) Tj
-ET
-BT 0.170 0.290 0.210 rg 0 Tc
-/F1 9.2 Tf
-1 0 0 1 59.00 589.10 Tm
-(-) Tj
-ET
-BT 0.040 0.070 0.130 rg 0 Tc
-/F1 9.2 Tf
-1 0 0 1 72.00 589.10 Tm
-(Owned checkout and post-purchase revenue \(discounts, coupons, payment rules\) in TypeScript, React, Node.js) Tj
-ET
-BT 0.040 0.070 0.130 rg 0 Tc
-/F1 9.2 Tf
-1 0 0 1 72.00 575.50 Tm
-(serverless, MongoDB, and AWS, including payments, contracts, and production support.) Tj
-ET
-BT 0.170 0.290 0.210 rg 0 Tc
-/F1 9.2 Tf
-1 0 0 1 59.00 558.40 Tm
-(-) Tj
-ET
-BT 0.040 0.070 0.130 rg 0 Tc
-/F1 9.2 Tf
-1 0 0 1 72.00 558.40 Tm
-(Led unified and bundle commerce across checkout, Payment Layer, Salesforce, and TOTVS RM so mixed one-shot) Tj
-ET
-BT 0.040 0.070 0.130 rg 0 Tc
-/F1 9.2 Tf
-1 0 0 1 72.00 544.80 Tm
-(plus recurring orders kept consistent contract and installment payloads.) Tj
-ET
-BT 0.170 0.290 0.210 rg 0 Tc
-/F1 9.2 Tf
-1 0 0 1 59.00 527.70 Tm
-(-) Tj
-ET
-BT 0.040 0.070 0.130 rg 0 Tc
-/F1 9.2 Tf
-1 0 0 1 72.00 527.70 Tm
-(Operated ~200k+ monthly order and contract sync events to Salesforce and Payment Layer, plus ~60k-90k RM) Tj
-ET
-BT 0.040 0.070 0.130 rg 0 Tc
-/F1 9.2 Tf
-1 0 0 1 72.00 514.10 Tm
-(installment syncs, with lock-aware retry and requeue.) Tj
-ET
-BT 0.170 0.290 0.210 rg 0 Tc
-/F1 9.2 Tf
-1 0 0 1 59.00 497.00 Tm
-(-) Tj
-ET
-BT 0.040 0.070 0.130 rg 0 Tc
-/F1 9.2 Tf
-1 0 0 1 72.00 497.00 Tm
-(Cut Salesforce coupon sync DLQ peaks from ~15k messages to the low hundreds under burst traffic, and kept the) Tj
-ET
-BT 0.040 0.070 0.130 rg 0 Tc
-/F1 9.2 Tf
-1 0 0 1 72.00 483.40 Tm
-(recurring-payment SQS DLQ at zero backlog.) Tj
-ET
-BT 0.170 0.290 0.210 rg 0 Tc
-/F1 9.2 Tf
-1 0 0 1 59.00 466.30 Tm
-(-) Tj
-ET
-BT 0.040 0.070 0.130 rg 0 Tc
-/F1 9.2 Tf
-1 0 0 1 72.00 466.30 Tm
-(Raised conversions by 12% and checkout throughput by more than 80% after an AWS modernization and) Tj
-ET
-BT 0.040 0.070 0.130 rg 0 Tc
-/F1 9.2 Tf
-1 0 0 1 72.00 452.70 Tm
-(zero-downtime cutover.) Tj
-ET
-BT 0.170 0.290 0.210 rg 0 Tc
-/F1 9.2 Tf
-1 0 0 1 59.00 435.60 Tm
-(-) Tj
-ET
-BT 0.040 0.070 0.130 rg 0 Tc
-/F1 9.2 Tf
-1 0 0 1 72.00 435.60 Tm
-(Used PostgreSQL, MySQL, Redis, RabbitMQ, Kafka, Azure Service Bus, MassTransit, and Kubernetes. Applied DDD,) Tj
-ET
-BT 0.040 0.070 0.130 rg 0 Tc
-/F1 9.2 Tf
-1 0 0 1 72.00 422.00 Tm
-(NUnit, xUnit, and legacy modernization.) Tj
-ET
-BT 0.040 0.070 0.130 rg 0 Tc
-/F2 11 Tf
-1 0 0 1 58.00 400.90 Tm
-(Levilo | February 2016 - April 2017) Tj
-ET
-BT 0.170 0.290 0.210 rg 0 Tc
-/F1 9.2 Tf
-1 0 0 1 58.00 385.90 Tm
-(Software Engineer  |  SaaS) Tj
-ET
-BT 0.170 0.290 0.210 rg 0 Tc
-/F1 9.2 Tf
-1 0 0 1 59.00 370.90 Tm
-(-) Tj
-ET
-BT 0.040 0.070 0.130 rg 0 Tc
-/F1 9.2 Tf
-1 0 0 1 72.00 370.90 Tm
-(Kept the original desktop product and re-architected it as SaaS on ASP.NET MVC, Razor views, jQuery, and) Tj
-ET
-BT 0.040 0.070 0.130 rg 0 Tc
-/F1 9.2 Tf
-1 0 0 1 72.00 357.30 Tm
-(AdminLTE. Monthly churn fell from 18% to 3%.) Tj
-ET
-BT 0.170 0.290 0.210 rg 0 Tc
-/F1 9.2 Tf
-1 0 0 1 59.00 340.20 Tm
-(-) Tj
-ET
-BT 0.040 0.070 0.130 rg 0 Tc
-/F1 9.2 Tf
-1 0 0 1 72.00 340.20 Tm
-(Operated cloud infrastructure for 5,000+ client operations. Used PostgreSQL, MySQL, Redis, RabbitMQ, Kafka,) Tj
-ET
-BT 0.040 0.070 0.130 rg 0 Tc
-/F1 9.2 Tf
-1 0 0 1 72.00 326.60 Tm
-(Azure Service Bus, and MassTransit, with DDD, NUnit, xUnit, and legacy modernization.) Tj
-ET
-BT 0.040 0.070 0.130 rg 0 Tc
-/F2 11 Tf
-1 0 0 1 58.00 305.50 Tm
+1 0 0 1 58.00 649.80 Tm
 (Senac | January 2015 - January 2016) Tj
 ET
 BT 0.170 0.290 0.210 rg 0 Tc
 /F1 9.2 Tf
-1 0 0 1 58.00 290.50 Tm
-(Software Engineer  |  Education) Tj
+1 0 0 1 58.00 634.80 Tm
+(Software Engineer Intern  |  Education) Tj
 ET
 BT 0.170 0.290 0.210 rg 0 Tc
 /F1 9.2 Tf
-1 0 0 1 59.00 275.50 Tm
+1 0 0 1 59.00 619.80 Tm
 (-) Tj
 ET
 BT 0.040 0.070 0.130 rg 0 Tc
 /F1 9.2 Tf
-1 0 0 1 72.00 275.50 Tm
-(Launched student payments with ASP.NET Identity on the .NET Framework and replaced manual invoice support with) Tj
-ET
-BT 0.040 0.070 0.130 rg 0 Tc
-/F1 9.2 Tf
-1 0 0 1 72.00 261.90 Tm
-(self-service. Used PostgreSQL, MySQL, Redis, RabbitMQ, Kafka, Azure Service Bus, MassTransit, DDD, NUnit,) Tj
-ET
-BT 0.040 0.070 0.130 rg 0 Tc
-/F1 9.2 Tf
-1 0 0 1 72.00 248.30 Tm
-(xUnit, and legacy modernization.) Tj
+1 0 0 1 72.00 619.80 Tm
+(Launched student payments and replaced manual invoice support with self-service.) Tj
 ET
 BT 0.170 0.290 0.210 rg 0 Tc
 /F2 9 Tf
-1 0 0 1 58.00 223.20 Tm
+1 0 0 1 58.00 594.70 Tm
 (EDUCATION) Tj
 ET
-0.780 0.800 0.830 rg 58 215.65 496 0.55 re f
+0.780 0.800 0.830 rg 58 587.15 496 0.55 re f
 BT 0.040 0.070 0.130 rg 0 Tc
 /F2 11 Tf
-1 0 0 1 58.00 204.20 Tm
+1 0 0 1 58.00 575.70 Tm
 (University of Sao Paulo \(USP\) | January 2019 - December 2022) Tj
 ET
 BT 0.170 0.290 0.210 rg 0 Tc
 /F1 9.2 Tf
-1 0 0 1 58.00 189.20 Tm
+1 0 0 1 58.00 560.70 Tm
 (Bachelor's degree in Information Systems) Tj
 ET
 BT 0.170 0.290 0.210 rg 0 Tc
 /F2 9 Tf
-1 0 0 1 58.00 166.20 Tm
+1 0 0 1 58.00 537.70 Tm
 (CERTIFICATIONS) Tj
 ET
-0.780 0.800 0.830 rg 58 158.65 496 0.55 re f
+0.780 0.800 0.830 rg 58 530.15 496 0.55 re f
 BT 0.040 0.070 0.130 rg 0 Tc
 /F1 9.2 Tf
-1 0 0 1 58.00 147.20 Tm
+1 0 0 1 58.00 518.70 Tm
 (EF SET English Certificate \(C2 Proficient\), EF SET, December 2025) Tj
 ET
 BT 0.170 0.290 0.210 rg 0 Tc
 /F2 9 Tf
-1 0 0 1 58.00 121.60 Tm
+1 0 0 1 58.00 493.10 Tm
 (LANGUAGES) Tj
 ET
-0.780 0.800 0.830 rg 58 114.05 496 0.55 re f
+0.780 0.800 0.830 rg 58 485.55 496 0.55 re f
 BT 0.040 0.070 0.130 rg 0 Tc
 /F1 9.2 Tf
-1 0 0 1 58.00 102.60 Tm
+1 0 0 1 58.00 474.10 Tm
 (English: C2 | Portuguese: Native | Spanish: Conversational) Tj
 ET
 endstream
@@ -606,12 +436,12 @@ xref
 0000000135 00000 n 
 0000000232 00000 n 
 0000000334 00000 n 
-0000000601 00000 n 
-0000008074 00000 n 
-0000008915 00000 n 
-0000015402 00000 n 
+0000000557 00000 n 
+0000007266 00000 n 
+0000008107 00000 n 
+0000010347 00000 n 
 trailer
 << /Size 10 /Root 1 0 R /Info 5 0 R >>
 startxref
-15538
+10483
 %%EOF

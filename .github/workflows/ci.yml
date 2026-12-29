@@ -19,4 +19,3 @@ jobs:
       - run: npm run typecheck
       - run: npm run build
       - run: npm run resume:pdf -- --out /tmp/felipe-silva-resume.pdf
-      - run: npm run onepager:pdf -- --out /tmp/felipe-silva-one-pager.pdf

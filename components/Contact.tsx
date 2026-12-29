@@ -34,7 +34,7 @@ export default function Contact() {
               id="contact-heading"
               className="mt-3 text-balance font-display text-3xl tracking-tight md:text-4xl"
             >
-              Hiring for a senior .NET or full-stack role?
+              Have a role, or a problem worth solving?
             </h2>
             <p className="mt-4 max-w-prose text-pretty text-base text-white/90">
               {profile.contactBrief}
@@ -53,9 +53,6 @@ export default function Contact() {
               </a>
               <a href={profile.resumePdf} download className="cta-ghost">
                 Download resume
-              </a>
-              <a href={profile.onePagerPdf} download className="cta-ghost">
-                Download one-pager
               </a>
             </div>
           </Reveal>
