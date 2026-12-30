@@ -5,6 +5,7 @@ export const profile = {
   resumeFocus: 'C# | .NET | React | SQL | Azure | AWS',
   tagline:
     'I find the real problem, fix it at the root, and automate the routine when the return is worth it.',
+  currentWork: 'Pharmacy and hospital data ingestion',
   company: 'IQVIA',
   location: 'Spain',
   siteUrl: 'https://felipewrsilva.dev',
@@ -24,11 +25,11 @@ export const profile = {
 }
 
 export const summary = [
-  'Senior Software Engineer in Spain with 10+ years building production systems. At IQVIA I own healthcare data platforms under real load. Earlier roles covered payments, enterprise security, and SaaS.',
+  'Senior Software Engineer in Spain with 10+ years building production systems. At IQVIA I work on pharmacy and hospital data ingestion under very large volume, and on legacy systems when a replacement is the right move. Earlier roles covered payments, enterprise security, and SaaS.',
 ]
 
 export const about = {
-  lead: 'Senior Software Engineer in Spain, currently at IQVIA. Ten years shipping systems people depend on, mostly in healthcare, payments, and operations.',
+  lead: 'Senior Software Engineer in Spain, currently at IQVIA. I work on pharmacy and hospital data ingestion, and on legacy systems when they need a replacement sized to the need.',
   body: 'I like work that is clear, viable, and a little more elegant than it needs to be. I use AI in the daily craft, and I keep specializing so the next hard problem meets a sharper engineer.',
 } as const
 
@@ -55,13 +56,13 @@ export const proofs = [
   {
     client: 'IQVIA',
     title: 'Large files that used to fail now finish',
-    body: 'A high-volume healthcare ingestion path kept collapsing under load. I stabilized it without rewriting the platform around it.',
+    body: 'A pharmacy and hospital ingestion path kept collapsing under load. I stabilized it without rewriting the platform around it.',
     result: 'Largest-file runtime fell from 3+ hours or failure to under 20 minutes.',
   },
   {
     client: 'IQVIA',
     title: 'A heavy routine became a live path',
-    body: 'Extract work depended on SSIS and a manual CSV route. I replaced that routine with a path that runs in production.',
+    body: 'Extract work depended on a manual production routine. I replaced that routine with a path that runs in production.',
     result: 'Routine production support time fell by 75%.',
   },
   {
@@ -77,7 +78,7 @@ export const skills = {
   Backend: ['.NET', 'ASP.NET Core', 'REST APIs'],
   Frontend: ['React'],
   'Cloud and data': ['SQL Server', 'PostgreSQL', 'Azure', 'AWS'],
-  Delivery: ['Docker', 'Kubernetes', 'CI/CD', 'AI-assisted development'],
+  Delivery: ['Docker', 'Kubernetes', 'CI/CD'],
 } as const
 
 export const resumeSkills = skills
@@ -99,18 +100,19 @@ export const experience: ExperienceRole[] = [
     company: 'IQVIA',
     role: profile.title,
     period: 'November 2019 - Present',
-    industry: 'Healthcare technology',
+    industry: 'Healthcare data',
     audience: 'Pharmaceutical and healthcare data customers',
     overview:
-      'Senior engineer for high-volume healthcare data. Ingestion, extract, APIs, and operator tools.',
+      'Senior engineer for pharmacy and hospital data ingestion. Legacy systems, replacement design, APIs, and operator tools.',
     siteLine:
-      'Healthcare data platforms under real production load. Ingestion, extract, APIs, and operator tools.',
+      'Pharmacy and hospital data ingestion under very large volume. Legacy systems and replacement work when the current design no longer fits.',
     bullets: [
+      'Own pharmacy and hospital data ingestion that has to keep running under very large volume.',
       'Cut largest-file runtime from 3+ hours or failure to under 20 minutes on a high-volume ingestion path.',
-      'Built and maintained APIs and operator UIs, and improved older screens.',
-      'Took part in designing and splitting microservices and distributed APIs.',
+      'Work across legacy systems and shape replacement systems when the current design no longer fits the need.',
       'Shipped a live extract path that replaced a manual production routine. Cut routine support time by 75%.',
-      'Mentored peers on production RCA and delivery standards.',
+      'Built and maintained APIs and operator UIs, and improved older screens.',
+      'Act as a technical reference for peers on production RCA and delivery standards.',
     ],
   },
   {
@@ -126,7 +128,7 @@ export const experience: ExperienceRole[] = [
     bullets: [
       'Led the backend OS migration so the product ran in customer environments that previously blocked upgrades.',
       'Built partner APIs and moved async work behind clearer service boundaries, cutting recurring integration defects.',
-      'Implemented or integrated MFA and applied secure development practices.',
+      'Implemented MFA and applied secure development practices.',
     ],
   },
   {
@@ -156,10 +158,10 @@ export const experience: ExperienceRole[] = [
     overview:
       'Full-stack engineer who kept the original desktop product and migrated it to SaaS.',
     siteLine:
-      'Desktop product moved to SaaS. Monthly churn fell from 18% to 3%.',
+      'Desktop product moved to SaaS, with cloud operations for client work.',
     bullets: [
-      'Kept the original desktop product and re-architected it as SaaS. Monthly churn fell from 18% to 3%.',
-      'Operated cloud infrastructure for 5,000+ client operations.',
+      'Kept the original desktop product and re-architected it as SaaS.',
+      'Operated cloud infrastructure for client operations.',
     ],
   },
   {

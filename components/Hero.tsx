@@ -32,6 +32,10 @@ export default function Hero() {
           </span>
         </h1>
 
+        <p className="rise mt-4 max-w-xl text-pretty text-base text-white/80 md:text-lg">
+          {profile.currentWork}
+        </p>
+
         <ul
           className="rise mt-3 flex max-w-2xl flex-wrap gap-y-1 font-mono text-sm uppercase tracking-[0.1em] text-accent-soft"
           style={{ animationDelay: '0.16s' }}

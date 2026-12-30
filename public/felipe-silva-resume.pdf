@@ -15,7 +15,7 @@ endobj
 << /Title (FELIPE SILVA - Senior Software Engineer) /Author (FELIPE SILVA) /Subject (C# | .NET | React | SQL | Azure | AWS) /Creator (data/cv.ts) /Producer (portfolio resume builder) >>
 endobj
 6 0 obj
-<< /Length 5202 >>
+<< /Length 5606 >>
 stream
 BT 0.040 0.070 0.130 rg 0 Tc
 /F2 22 Tf
@@ -92,174 +92,189 @@ ET
 BT 0.040 0.070 0.130 rg 0 Tc
 /F1 9.4 Tf
 1 0 0 1 54.00 607.00 Tm
-(Senior Software Engineer in Spain with 10+ years building production systems. At IQVIA I own healthcare data platforms) Tj
+(Senior Software Engineer in Spain with 10+ years building production systems. At IQVIA I work on pharmacy and) Tj
 ET
 BT 0.040 0.070 0.130 rg 0 Tc
 /F1 9.4 Tf
 1 0 0 1 54.00 592.80 Tm
-(under real load. Earlier roles covered payments, enterprise security, and SaaS.) Tj
+(hospital data ingestion under very large volume, and on legacy systems when a replacement is the right move. Earlier) Tj
+ET
+BT 0.040 0.070 0.130 rg 0 Tc
+/F1 9.4 Tf
+1 0 0 1 54.00 578.60 Tm
+(roles covered payments, enterprise security, and SaaS.) Tj
 ET
 BT 0.170 0.290 0.210 rg 0 Tc
 /F2 9.2 Tf
-1 0 0 1 54.00 544.60 Tm
+1 0 0 1 54.00 530.40 Tm
 (TECHNICAL SKILLS) Tj
 ET
-0.780 0.800 0.830 rg 54 536.00 504 0.6 re f
+0.780 0.800 0.830 rg 54 521.80 504 0.6 re f
 BT 0.040 0.070 0.130 rg 0 Tc
 /F2 9.4 Tf
-1 0 0 1 54.00 522.60 Tm
+1 0 0 1 54.00 508.40 Tm
 (Languages: ) Tj
 /F1 9.4 Tf
-1 0 0 1 109.37 522.60 Tm
+1 0 0 1 109.37 508.40 Tm
 (C#, TypeScript, SQL) Tj
 ET
 BT 0.040 0.070 0.130 rg 0 Tc
 /F2 9.4 Tf
-1 0 0 1 54.00 504.40 Tm
+1 0 0 1 54.00 490.20 Tm
 (Backend: ) Tj
 /F1 9.4 Tf
-1 0 0 1 98.92 504.40 Tm
+1 0 0 1 98.92 490.20 Tm
 (.NET, ASP.NET Core, REST APIs) Tj
 ET
 BT 0.040 0.070 0.130 rg 0 Tc
 /F2 9.4 Tf
-1 0 0 1 54.00 486.20 Tm
+1 0 0 1 54.00 472.00 Tm
 (Frontend: ) Tj
 /F1 9.4 Tf
-1 0 0 1 100.47 486.20 Tm
+1 0 0 1 100.47 472.00 Tm
 (React) Tj
 ET
 BT 0.040 0.070 0.130 rg 0 Tc
 /F2 9.4 Tf
-1 0 0 1 54.00 468.00 Tm
+1 0 0 1 54.00 453.80 Tm
 (Cloud and data: ) Tj
 /F1 9.4 Tf
-1 0 0 1 127.64 468.00 Tm
+1 0 0 1 127.64 453.80 Tm
 (SQL Server, PostgreSQL, Azure, AWS) Tj
 ET
 BT 0.040 0.070 0.130 rg 0 Tc
 /F2 9.4 Tf
-1 0 0 1 54.00 449.80 Tm
+1 0 0 1 54.00 435.60 Tm
 (Delivery: ) Tj
 /F1 9.4 Tf
-1 0 0 1 96.32 449.80 Tm
-(Docker, Kubernetes, CI/CD, AI-assisted development) Tj
+1 0 0 1 96.32 435.60 Tm
+(Docker, Kubernetes, CI/CD) Tj
 ET
 BT 0.170 0.290 0.210 rg 0 Tc
 /F2 9.2 Tf
-1 0 0 1 54.00 405.60 Tm
+1 0 0 1 54.00 391.40 Tm
 (PROFESSIONAL EXPERIENCE) Tj
 ET
-0.780 0.800 0.830 rg 54 397.00 504 0.6 re f
+0.780 0.800 0.830 rg 54 382.80 504 0.6 re f
 BT 0.040 0.070 0.130 rg 0 Tc
 /F2 11 Tf
-1 0 0 1 54.00 383.60 Tm
+1 0 0 1 54.00 369.40 Tm
 (IQVIA) Tj
 ET
 BT 0.290 0.330 0.400 rg 0 Tc
 /F1 9 Tf
-1 0 0 1 454.96 383.60 Tm
+1 0 0 1 454.96 369.40 Tm
 (November 2019 - Present) Tj
 ET
 BT 0.170 0.290 0.210 rg 0 Tc
 /F1 9.2 Tf
-1 0 0 1 54.00 367.60 Tm
-(Senior Software Engineer   |   Healthcare technology) Tj
+1 0 0 1 54.00 353.40 Tm
+(Senior Software Engineer   |   Healthcare data) Tj
 ET
 BT 0.170 0.290 0.210 rg 0 Tc
 /F1 9.4 Tf
-1 0 0 1 55.00 351.60 Tm
+1 0 0 1 55.00 337.40 Tm
 (-) Tj
 ET
 BT 0.040 0.070 0.130 rg 0 Tc
 /F1 9.4 Tf
-1 0 0 1 68.00 351.60 Tm
+1 0 0 1 68.00 337.40 Tm
+(Own pharmacy and hospital data ingestion that has to keep running under very large volume.) Tj
+ET
+BT 0.170 0.290 0.210 rg 0 Tc
+/F1 9.4 Tf
+1 0 0 1 55.00 319.70 Tm
+(-) Tj
+ET
+BT 0.040 0.070 0.130 rg 0 Tc
+/F1 9.4 Tf
+1 0 0 1 68.00 319.70 Tm
 (Cut largest-file runtime from 3+ hours or failure to under 20 minutes on a high-volume ingestion path.) Tj
 ET
 BT 0.170 0.290 0.210 rg 0 Tc
 /F1 9.4 Tf
-1 0 0 1 55.00 333.90 Tm
+1 0 0 1 55.00 302.00 Tm
 (-) Tj
 ET
 BT 0.040 0.070 0.130 rg 0 Tc
 /F1 9.4 Tf
-1 0 0 1 68.00 333.90 Tm
-(Built and maintained APIs and operator UIs, and improved older screens.) Tj
+1 0 0 1 68.00 302.00 Tm
+(Work across legacy systems and shape replacement systems when the current design no longer fits the need.) Tj
 ET
 BT 0.170 0.290 0.210 rg 0 Tc
 /F1 9.4 Tf
-1 0 0 1 55.00 316.20 Tm
+1 0 0 1 55.00 284.30 Tm
 (-) Tj
 ET
 BT 0.040 0.070 0.130 rg 0 Tc
 /F1 9.4 Tf
-1 0 0 1 68.00 316.20 Tm
-(Took part in designing and splitting microservices and distributed APIs.) Tj
-ET
-BT 0.170 0.290 0.210 rg 0 Tc
-/F1 9.4 Tf
-1 0 0 1 55.00 298.50 Tm
-(-) Tj
-ET
-BT 0.040 0.070 0.130 rg 0 Tc
-/F1 9.4 Tf
-1 0 0 1 68.00 298.50 Tm
+1 0 0 1 68.00 284.30 Tm
 (Shipped a live extract path that replaced a manual production routine. Cut routine support time by 75%.) Tj
 ET
 BT 0.170 0.290 0.210 rg 0 Tc
 /F1 9.4 Tf
-1 0 0 1 55.00 280.80 Tm
+1 0 0 1 55.00 266.60 Tm
 (-) Tj
 ET
 BT 0.040 0.070 0.130 rg 0 Tc
 /F1 9.4 Tf
-1 0 0 1 68.00 280.80 Tm
-(Mentored peers on production RCA and delivery standards.) Tj
+1 0 0 1 68.00 266.60 Tm
+(Built and maintained APIs and operator UIs, and improved older screens.) Tj
+ET
+BT 0.170 0.290 0.210 rg 0 Tc
+/F1 9.4 Tf
+1 0 0 1 55.00 248.90 Tm
+(-) Tj
+ET
+BT 0.040 0.070 0.130 rg 0 Tc
+/F1 9.4 Tf
+1 0 0 1 68.00 248.90 Tm
+(Act as a technical reference for peers on production RCA and delivery standards.) Tj
 ET
 BT 0.040 0.070 0.130 rg 0 Tc
 /F2 11 Tf
-1 0 0 1 54.00 235.10 Tm
+1 0 0 1 54.00 203.20 Tm
 (Fidelis Security) Tj
 ET
 BT 0.290 0.330 0.400 rg 0 Tc
 /F1 9 Tf
-1 0 0 1 454.95 235.10 Tm
+1 0 0 1 454.95 203.20 Tm
 (April 2018 - October 2019) Tj
 ET
 BT 0.170 0.290 0.210 rg 0 Tc
 /F1 9.2 Tf
-1 0 0 1 54.00 219.10 Tm
+1 0 0 1 54.00 187.20 Tm
 (Software Engineer   |   Enterprise security) Tj
 ET
 BT 0.170 0.290 0.210 rg 0 Tc
 /F1 9.4 Tf
-1 0 0 1 55.00 203.10 Tm
+1 0 0 1 55.00 171.20 Tm
 (-) Tj
 ET
 BT 0.040 0.070 0.130 rg 0 Tc
 /F1 9.4 Tf
-1 0 0 1 68.00 203.10 Tm
+1 0 0 1 68.00 171.20 Tm
 (Led the backend OS migration so the product ran in customer environments that previously blocked upgrades.) Tj
 ET
 BT 0.170 0.290 0.210 rg 0 Tc
 /F1 9.4 Tf
-1 0 0 1 55.00 185.40 Tm
+1 0 0 1 55.00 153.50 Tm
 (-) Tj
 ET
 BT 0.040 0.070 0.130 rg 0 Tc
 /F1 9.4 Tf
-1 0 0 1 68.00 185.40 Tm
+1 0 0 1 68.00 153.50 Tm
 (Built partner APIs and moved async work behind clearer service boundaries, cutting recurring integration defects.) Tj
 ET
 BT 0.170 0.290 0.210 rg 0 Tc
 /F1 9.4 Tf
-1 0 0 1 55.00 167.70 Tm
+1 0 0 1 55.00 135.80 Tm
 (-) Tj
 ET
 BT 0.040 0.070 0.130 rg 0 Tc
 /F1 9.4 Tf
-1 0 0 1 68.00 167.70 Tm
-(Implemented or integrated MFA and applied secure development practices.) Tj
+1 0 0 1 68.00 135.80 Tm
+(Implemented MFA and applied secure development practices.) Tj
 ET
 endstream
 endobj
@@ -267,7 +282,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 6 0 R /Annots [<< /Type /Annot /Subtype /Link /Rect [92.12 676.00 158.52 687.00] /Border [0 0 0] /A << /S /URI /URI (tel:+34657990070) >> >> << /Type /Annot /Subtype /Link /Rect [174.91 676.00 273.29 687.00] /Border [0 0 0] /A << /S /URI /URI (mailto:contact@felipewrsilva.dev) >> >> << /Type /Annot /Subtype /Link /Rect [54.00 663.00 158.86 674.00] /Border [0 0 0] /A << /S /URI /URI (https://linkedin.com/in/felipewrsilva) >> >> << /Type /Annot /Subtype /Link /Rect [175.24 663.00 265.46 674.00] /Border [0 0 0] /A << /S /URI /URI (https://github.com/felipewrsilva) >> >> << /Type /Annot /Subtype /Link /Rect [281.85 663.00 344.20 674.00] /Border [0 0 0] /A << /S /URI /URI (https://felipewrsilva.dev) >> >>] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> >>
 endobj
 8 0 obj
-<< /Length 4119 >>
+<< /Length 4077 >>
 stream
 BT 0.290 0.330 0.400 rg 0 Tc
 /F1 8.6 Tf
@@ -374,7 +389,7 @@ ET
 BT 0.040 0.070 0.130 rg 0 Tc
 /F1 9.4 Tf
 1 0 0 1 68.00 478.40 Tm
-(Kept the original desktop product and re-architected it as SaaS. Monthly churn fell from 18% to 3%.) Tj
+(Kept the original desktop product and re-architected it as SaaS.) Tj
 ET
 BT 0.170 0.290 0.210 rg 0 Tc
 /F1 9.4 Tf
@@ -384,7 +399,7 @@ ET
 BT 0.040 0.070 0.130 rg 0 Tc
 /F1 9.4 Tf
 1 0 0 1 68.00 455.80 Tm
-(Operated cloud infrastructure for 5,000+ client operations.) Tj
+(Operated cloud infrastructure for client operations.) Tj
 ET
 BT 0.040 0.070 0.130 rg 0 Tc
 /F2 11 Tf
@@ -468,11 +483,11 @@ xref
 0000000232 00000 n 
 0000000334 00000 n 
 0000000535 00000 n 
-0000005789 00000 n 
-0000006630 00000 n 
-0000010801 00000 n 
+0000006193 00000 n 
+0000007034 00000 n 
+0000011163 00000 n 
 trailer
 << /Size 10 /Root 1 0 R /Info 5 0 R >>
 startxref
-10937
+11299
 %%EOF
